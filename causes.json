@@ -758,7 +758,7 @@
       "goal": 7000,
       "recurring": false,
       "supporters": 21,
-      "featured": true,
+      "featured": false,
       "pix": "6471931@vakinha.com.br"
     },
     {
@@ -778,7 +778,7 @@
       "goal": 20000,
       "recurring": false,
       "supporters": 33,
-      "featured": false,
+      "featured": true,
       "pix": "orquestra@vakinha.com.br"
     },
     {
@@ -998,7 +998,7 @@
       "goal": 18500,
       "recurring": false,
       "supporters": 23,
-      "featured": true,
+      "featured": false,
       "pix": "6441748@vakinha.com.br"
     },
     {
@@ -1038,7 +1038,7 @@
       "goal": 25000,
       "recurring": false,
       "supporters": 20,
-      "featured": false,
+      "featured": true,
       "pix": "6485768@vakinha.com.br"
     },
     {
