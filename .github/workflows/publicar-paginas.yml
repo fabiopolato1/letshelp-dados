@@ -4,7 +4,7 @@ name: Publicar páginas no site
 # à mão em Actions > Publicar páginas no site > Run workflow.
 on:
   push:
-    branches: [main]
+    branches: [main, seo-paginas-estaticas]
     paths:
       - causes.json
       - build/**
@@ -15,9 +15,14 @@ concurrency:
   group: publicar-paginas
   cancel-in-progress: false
 
+permissions:
+  contents: write
+
 jobs:
   publicar:
     runs-on: ubuntu-latest
+    env:
+      FTP_SERVER: ${{ secrets.FTP_SERVER }}
     steps:
       - uses: actions/checkout@v4
 
@@ -28,7 +33,20 @@ jobs:
       - name: Gerar páginas
         run: python3 build/gerar_paginas.py
 
+      # Guarda o resultado na branch "paginas" (histórico do que foi gerado).
+      - name: Guardar páginas geradas na branch paginas
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: paginas
+          publish_dir: ./dist
+          force_orphan: true
+          commit_message: "Páginas geradas de ${{ github.sha }}"
+
+      # Só envia para a hospedagem quando os segredos de FTP existem
+      # e a mudança está na main.
       - name: Enviar para a hospedagem (FTP)
+        if: env.FTP_SERVER != '' && github.ref == 'refs/heads/main'
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ${{ secrets.FTP_SERVER }}
@@ -36,4 +54,4 @@ jobs:
           password: ${{ secrets.FTP_PASSWORD }}
           protocol: ftps
           local-dir: ./dist/
-          server-dir: ${{ secrets.FTP_DIR || './' }}
+          server-dir: ./

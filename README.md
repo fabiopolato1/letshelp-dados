@@ -16,7 +16,7 @@ A cada mudança no `causes.json`, a Action **Publicar páginas no site** roda `b
 
 O modelo da página e a lista de categorias vêm do próprio site (`/categoria.html` e `main.js`). Se o modelo mudar a ponto de o script não achar um trecho, a Action falha e nada é publicado.
 
-Segredos do repositório (Settings > Secrets and variables > Actions): `FTP_SERVER`, `FTP_USERNAME`, `FTP_PASSWORD` e, se a conta FTP não começar em `public_html`, `FTP_DIR` (ex.: `public_html/`).
+Segredos do repositório (Settings > Secrets and variables > Actions): `FTP_SERVER`, `FTP_USERNAME` e `FTP_PASSWORD`. A conta FTP deve ter como pasta inicial só a do site (`/letshelp.com.br`), porque a hospedagem guarda outros sites. Sem os segredos, a Action só gera as páginas e guarda na branch `paginas`.
 
 No `.htaccess` da hospedagem, antes da regra que já manda `/categoria/...` para `categoria.html`:
 
