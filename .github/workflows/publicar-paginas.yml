@@ -4,7 +4,7 @@ name: Publicar páginas no site
 # à mão em Actions > Publicar páginas no site > Run workflow.
 on:
   push:
-    branches: [main, seo-paginas-estaticas]
+    branches: [main]
     paths:
       - causes.json
       - build/**
