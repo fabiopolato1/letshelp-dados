@@ -1,0 +1,39 @@
+name: Publicar páginas no site
+
+# Roda sempre que as causas da semana mudam, e também pode ser disparado
+# à mão em Actions > Publicar páginas no site > Run workflow.
+on:
+  push:
+    branches: [main]
+    paths:
+      - causes.json
+      - build/**
+      - .github/workflows/publicar-paginas.yml
+  workflow_dispatch:
+
+concurrency:
+  group: publicar-paginas
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Gerar páginas
+        run: python3 build/gerar_paginas.py
+
+      - name: Enviar para a hospedagem (FTP)
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          local-dir: ./dist/
+          server-dir: ${{ secrets.FTP_DIR || './' }}
