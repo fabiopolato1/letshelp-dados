@@ -252,6 +252,7 @@ def main():
             urls.append((f"{SITE}/categoria/{k}", "0.8"))
         print(f"categoria/{k}.html  {len(lista)} causas")
     urls.append((SITE + "/apoie", "0.5"))
+    urls.append((SITE + "/privacidade", "0.3"))
 
     with open(os.path.join(a.saida, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write(sitemap(urls, atualizado_iso))
