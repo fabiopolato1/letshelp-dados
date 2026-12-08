@@ -1,1947 +1,1945 @@
 {
-  "updated": "2026-11-30",
-  "causes": [
-    {
-      "id": "ajude-o-gatinho-bankro",
-      "title": "Bankro, o gatinho que caiu do 3º andar",
-      "organizer": "thais.dg",
-      "location": "Campos dos Goytacazes/RJ",
-      "category": "animais",
-      "tags": [
-        "animais"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/ajude-o-gatinho-bankro",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6497881/1795815165.758.jpg",
-      "description": "O gatinho Bankro pulou da janela do apartamento e se machucou muito na queda. A vaquinha paga a cirurgia e o tratamento para ele voltar a andar.",
-      "raised": 600.0,
-      "goal": 2500,
-      "recurring": false,
-      "supporters": 9,
-      "featured": true,
-      "pix": "6497881@vakinha.com.br"
-    },
-    {
-      "id": "uma-chance-de-viver-ajude-o-gatinho-a-vencer-essa-batalha",
-      "title": "Uma chance de viver para o gatinho da rua",
-      "organizer": "Ana Flávia",
-      "location": "Pirapozinho/SP",
-      "category": "animais",
-      "tags": [
-        "animais"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/uma-chance-de-viver-ajude-o-gatinho-a-vencer-essa-batalha",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6490864/1795566705.05.jpg",
-      "description": "Um gatinho comunitário, dócil e muito amado pela vizinhança, apareceu com o rosto machucado e parou de comer. O valor cobre veterinário, exames e remédios.",
-      "raised": 1054.5,
-      "goal": 3000,
-      "recurring": false,
-      "supporters": 35,
-      "featured": false,
-      "pix": "6490864@vakinha.com.br"
-    },
-    {
-      "id": "vakinha-pelo-bud-ajude-esse-gatinho-a-voltar-a-andar-marcos-alexandre-mendes-fernandes",
-      "title": "Bud, o gatinho paraplégico, quer voltar a andar",
-      "organizer": "Marcos Alexandre",
-      "location": "Brasília/DF",
-      "category": "animais",
-      "tags": [
-        "animais"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/vakinha-pelo-bud-ajude-esse-gatinho-a-voltar-a-andar-marcos-alexandre-mendes-fernandes",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6455281/1794445607.087.jpg",
-      "description": "Bud é um filhote que alegrava o dia de uma equipe inteira e foi encontrado sem movimentar as patinhas traseiras. A arrecadação paga exames, cirurgia e fisioterapia.",
-      "raised": 2730.0,
-      "goal": 3300,
-      "recurring": false,
-      "supporters": 34,
-      "featured": false,
-      "pix": "6455281@vakinha.com.br"
-    },
-    {
-      "id": "ajude-gatinhos-abandonados-no-ipiranga",
-      "title": "18 gatinhos abandonados no Ipiranga",
-      "organizer": "Deborah Cassolla",
-      "location": "São Paulo/SP",
-      "category": "animais",
-      "tags": [
-        "animais"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/ajude-gatinhos-abandonados-no-ipiranga",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6459094/1794585483.238.jpg",
-      "description": "Dezoito gatinhos foram abandonados no Ipiranga e acolhidos por uma veterinária em lar temporário. A ajuda compra ração, areia e remédios até a adoção.",
-      "raised": 450.0,
-      "goal": 3000,
-      "recurring": false,
-      "supporters": 5,
-      "featured": false,
-      "pix": "6459094@vakinha.com.br"
-    },
-    {
-      "id": "ajude-na-cirurgia-do-gatinho-de-rua",
-      "title": "Cirurgia do Tonico, gatinho resgatado em Abatiá",
-      "organizer": "Gah",
-      "location": "Abatiá/PR",
-      "category": "animais",
-      "tags": [
-        "animais"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/ajude-na-cirurgia-do-gatinho-de-rua",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6425234/1793396100.806.jpg",
-      "description": "Tonico foi resgatado por uma ONG, provavelmente depois de um atropelamento, com o fêmur fraturado e sem conseguir andar. A vaquinha paga a cirurgia.",
-      "raised": 1079.24,
-      "goal": 1750,
-      "recurring": false,
-      "supporters": 35,
-      "featured": false,
-      "pix": "6425234@vakinha.com.br"
-    },
-    {
-      "id": "ajuda-medica-do-cachorro-rico",
-      "title": "Tratamento do cachorro Rico, atropelado",
-      "organizer": "Larissa Duarte",
-      "location": "São Paulo/SP",
-      "category": "animais",
-      "tags": [
-        "animais"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/ajuda-medica-do-cachorro-rico",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6377182/1793835421.jpg",
-      "description": "Rico fugiu de casa e foi atropelado por uma moto que não prestou socorro. A família precisa de ajuda com cirurgia, internação e medicamentos.",
-      "raised": 1450.0,
-      "goal": 10000,
-      "recurring": false,
-      "supporters": 28,
-      "featured": false,
-      "pix": "6377182@vakinha.com.br"
-    },
-    {
-      "id": "juntos-pela-patricia-tratamento-contra-o-cancer",
-      "title": "Imunoterapia para a Patrícia vencer o câncer de mama",
-      "organizer": "Cristiane Mabel",
-      "location": "Ponta Porã/MS",
-      "category": "cancer",
-      "tags": [
-        "cancer"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/juntos-pela-patricia-tratamento-contra-o-cancer",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6495010/1795705588.783.jpg",
-      "description": "Patrícia, 38 anos, enfrenta um câncer de mama triplo-negativo que não respondeu bem à quimioterapia. A médica pediu com urgência 4 ciclos de imunoterapia.",
-      "raised": 12982.0,
-      "goal": 20000,
-      "recurring": false,
-      "supporters": 114,
-      "featured": true,
-      "pix": "6495010@vakinha.com.br"
-    },
-    {
-      "id": "ajude-o-aguinaldo-vencer-o-cancer",
-      "title": "Aguinaldo contra o linfoma",
-      "organizer": "Tais de Almeida Rodrigues",
-      "location": "Forquilhinha/SC",
-      "category": "cancer",
-      "tags": [
-        "cancer"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/ajude-o-aguinaldo-vencer-o-cancer",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6499207/1795870479.11.jpg",
-      "description": "Aguinaldo, 47 anos, luta há dois anos contra um linfoma não Hodgkin. A arrecadação ajuda a pagar o tratamento e as despesas da família.",
-      "raised": 4571.2,
-      "goal": 80000,
-      "recurring": false,
-      "supporters": 46,
-      "featured": false,
-      "pix": "6499207@vakinha.com.br"
-    },
-    {
-      "id": "ajude-rivanna-no-tratamento-do-cancer",
-      "title": "Rivanna contra um câncer raro na coluna",
-      "organizer": "Rivanna",
-      "location": "Brasil",
-      "category": "cancer",
-      "tags": [
-        "cancer"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/ajude-rivanna-no-tratamento-do-cancer",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6487410/1795478312.924.jpg",
-      "description": "Mãe de duas filhas, Rivanna, 34 anos, descobriu um tumor raro na base da coluna. Ela precisa de cirurgia e tratamento de alto custo.",
-      "raised": 35236.87,
-      "goal": 60000,
-      "recurring": false,
-      "supporters": 500,
-      "featured": false,
-      "pix": "6487410@vakinha.com.br"
-    },
-    {
-      "id": "juntos-pelo-robson-ajude-na-luta-contra-o-cancer",
-      "title": "Juntos pelo Robson contra o câncer no fígado",
-      "organizer": "Eduardo",
-      "location": "Brasil",
-      "category": "cancer",
-      "tags": [
-        "cancer"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/juntos-pelo-robson-ajude-na-luta-contra-o-cancer",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6456020/1794487581.006.jpg",
-      "description": "Há cinco meses Robson espera o SUS para começar o tratamento do câncer no fígado, com muita dor e problemas renais. A vaquinha antecipa o tratamento.",
-      "raised": 8676.0,
-      "goal": 30000,
-      "recurring": false,
-      "supporters": 96,
-      "featured": false,
-      "pix": "6456020@vakinha.com.br"
-    },
-    {
-      "id": "vaquinha-contra-o-cancer-da-raquel",
-      "title": "Raquel, mãe solo, contra o câncer",
-      "organizer": "Raquel Rodrigues da Costa",
-      "location": "Brasil",
-      "category": "cancer",
-      "tags": [
-        "cancer"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/vaquinha-contra-o-cancer-da-raquel",
-      "image": "https://static.vakinha.com.br/static/v4/vaquinha_default.png",
-      "description": "Mãe solo de um adolescente, Raquel enfrenta um câncer na região pélvica e o tratamento gratuito não deu o resultado esperado. A ajuda paga a nova etapa.",
-      "raised": 805.0,
-      "goal": 3000,
-      "recurring": false,
-      "supporters": 11,
-      "featured": false,
-      "pix": "6499003@vakinha.com.br"
-    },
-    {
-      "id": "juntos-pela-luta-de-luis-fernando-senna-carlos-alberto-senna",
-      "title": "Luiz Fernando Senna contra o linfoma",
-      "organizer": "Carlos",
-      "location": "Petrópolis/RJ",
-      "category": "cancer",
-      "tags": [
-        "cancer"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/juntos-pela-luta-de-luis-fernando-senna-carlos-alberto-senna",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6479117/1795217146.284.jpg",
-      "description": "Luiz Fernando foi diagnosticado com um linfoma agressivo no ombro e precisa de quimioterapia e cuidados. Falta pouco para a meta.",
-      "raised": 11230.0,
-      "goal": 15000,
-      "recurring": false,
-      "supporters": 119,
-      "featured": false,
-      "pix": "6479117@vakinha.com.br"
-    },
-    {
-      "id": "meu-filho-vicente-se-recupera-apos-cirurgia-no-graacc",
-      "title": "Vicente, 5 anos, depois do tumor cerebral",
-      "organizer": "Mauricio",
-      "location": "Brasil",
-      "category": "criancas",
-      "tags": [
-        "criancas"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/meu-filho-vicente-se-recupera-apos-cirurgia-no-graacc",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6474472/1795056741.031.jpg",
-      "description": "Vicente, de 5 anos, teve um tumor cerebral de 4 cm retirado no GRAACC e agora enfrenta uma recuperação difícil e o tratamento contra o câncer.",
-      "raised": 12611.16,
-      "goal": 32300,
-      "recurring": false,
-      "supporters": 144,
-      "featured": true,
-      "pix": "6474472@vakinha.com.br"
-    },
-    {
-      "id": "otto-tem-9-meses-e-precisa-de-cirurgia",
-      "title": "Cirurgia de estrabismo para o Otto, 9 meses",
-      "organizer": "Suellen Fauro",
-      "location": "Joinville/SC",
-      "category": "criancas",
-      "tags": [
-        "criancas"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/otto-tem-9-meses-e-precisa-de-cirurgia",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6499655/1795884524.765.jpg",
-      "description": "Otto, de 9 meses, tem estrabismo de grande ângulo e precisa operar antes de 1 ano e 3 meses. A família arrecada o valor da cirurgia.",
-      "raised": 2219.07,
-      "goal": 15800,
-      "recurring": false,
-      "supporters": 20,
-      "featured": true,
-      "pix": "6499655@vakinha.com.br"
-    },
-    {
-      "id": "cirurgia-do-pequeno-bernardo-mariana-santos-assuncao",
-      "title": "Cirurgia do pequeno Bernardo",
-      "organizer": "Mary",
-      "location": "Amargosa/BA",
-      "category": "criancas",
-      "tags": [
-        "criancas"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/cirurgia-do-pequeno-bernardo-mariana-santos-assuncao",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6500517/1795908761.491.jpg",
-      "description": "Bernardo, de 5 anos, precisa operar as adenoides para voltar a respirar e dormir bem. A cirurgia e a recuperação custam R$ 10 mil.",
-      "raised": 508.0,
-      "goal": 10000,
-      "recurring": false,
-      "supporters": 12,
-      "featured": false,
-      "pix": "6500517@vakinha.com.br"
-    },
-    {
-      "id": "vaquinha-para-costear-os-exames-de-duas-criancas-com-deficientes-e-com-doenca-mucopolissacaridose",
-      "title": "Exames para dois irmãos com deficiência",
-      "organizer": "Elaine Santos",
-      "location": "Brasil",
-      "category": "criancas",
-      "tags": [
-        "criancas"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/vaquinha-para-costear-os-exames-de-duas-criancas-com-deficientes-e-com-doenca-mucopolissacaridose",
-      "image": "https://static.vakinha.com.br/static/v4/vaquinha_default.png",
-      "description": "Dois irmãos com a mesma deficiência precisam de exames e consultas todo mês, e os pais não conseguem pagar. A vaquinha garante o acompanhamento.",
-      "raised": 1220.04,
-      "goal": 2500,
-      "recurring": false,
-      "supporters": 54,
-      "featured": false,
-      "pix": "6470953@vakinha.com.br"
-    },
-    {
-      "id": "ajude-a-tornar-o-natal-das-criancas-do-alianca-mais-feliz",
-      "title": "Natal das crianças do Loteamento Aliança",
-      "organizer": "Natal Inclusiva",
-      "location": "Brasil",
-      "category": "criancas",
-      "tags": [
-        "criancas"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/ajude-a-tornar-o-natal-das-criancas-do-alianca-mais-feliz",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6470842/1794956076.252.jpg",
-      "description": "A Natal Inclusiva quer comprar brinquedos e oferecer um lanche às crianças de uma das comunidades mais carentes do bairro, junto com o conselho comunitário.",
-      "raised": 1640.0,
-      "goal": 4000,
-      "recurring": false,
-      "supporters": 23,
-      "featured": false,
-      "pix": "6470842@vakinha.com.br"
-    },
-    {
-      "id": "natal-dos-sonhos-na-casa-da-crianca-paralitica",
-      "title": "Natal dos Sonhos na Casa da Criança Paralítica",
-      "organizer": "Marjorie Marinelli",
-      "location": "Campinas/SP",
-      "category": "criancas",
-      "tags": [
-        "criancas"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/natal-dos-sonhos-na-casa-da-crianca-paralitica",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6485468/1795442934.562.jpg",
-      "description": "Uma ação de Natal para levar presentes, carinho e alegria às crianças atendidas pela Casa da Criança Paralítica de Campinas.",
-      "raised": 1069.0,
-      "goal": 7500,
-      "recurring": false,
-      "supporters": 15,
-      "featured": false,
-      "pix": "6485468@vakinha.com.br"
-    },
-    {
-      "id": "kristy-e-pedro-perderam-tudo-no-incendio-ajude-a-recomecar",
-      "title": "Kristy e Pedro perderam tudo no incêndio",
-      "organizer": "Kristy Costa Rocha",
-      "location": "Bagé/RS",
-      "category": "emergencias",
-      "tags": [
-        "emergencias"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/kristy-e-pedro-perderam-tudo-no-incendio-ajude-a-recomecar",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6500760/1795913555.776.jpg",
-      "description": "Em 28 de novembro um incêndio levou a casa do casal e tudo o que tinham: roupas, móveis e documentos. A vaquinha ajuda a recomeçar do zero.",
-      "raised": 3556.4,
-      "goal": 80000,
-      "recurring": false,
-      "supporters": 53,
-      "featured": true,
-      "pix": "6500760@vakinha.com.br"
-    },
-    {
-      "id": "tia-regina-76-anos-perdeu-a-casa-num-incendio-na-vila-mury",
-      "title": "Tia Regina, 76 anos, perdeu a casa no fogo",
-      "organizer": "Sirlene",
-      "location": "Volta Redonda/RJ",
-      "category": "emergencias",
-      "tags": [
-        "emergencias"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/tia-regina-76-anos-perdeu-a-casa-num-incendio-na-vila-mury",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6479753/79781d31-ca77-49b6-8f35-f6a64d976430.png",
-      "description": "Tia Regina tem 76 anos, dificuldade para andar e perdeu a casa onde sempre morou num incêndio. A família arrecada para reconstruir o lar.",
-      "raised": 2708.18,
-      "goal": 10000,
-      "recurring": false,
-      "supporters": 29,
-      "featured": true,
-      "pix": "6479753@vakinha.com.br"
-    },
-    {
-      "id": "seu-reg-perdeu-o-lar-e-o-comercio-em-um-incendio",
-      "title": "Seu Reg perdeu a casa e o comércio no fogo",
-      "organizer": "Franciele Lins",
-      "location": "Brasil",
-      "category": "emergencias",
-      "tags": [
-        "emergencias"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/seu-reg-perdeu-o-lar-e-o-comercio-em-um-incendio",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6481211/1795292553.076.jpg",
-      "description": "Um curto-circuito destruiu em minutos a casa e o pequeno comércio de Seu Reg, morador do Canaã há mais de 40 anos.",
-      "raised": 2469.67,
-      "goal": 5400,
-      "recurring": false,
-      "supporters": 83,
-      "featured": false,
-      "pix": "6481211@vakinha.com.br"
-    },
-    {
-      "id": "depois-do-incendio-inacio-e-paulo-precisam-de-um-lar",
-      "title": "Inácio e Paulo precisam de um novo lar",
-      "organizer": "Estela Gossler",
-      "location": "Brasil",
-      "category": "emergencias",
-      "tags": [
-        "emergencias"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/depois-do-incendio-inacio-e-paulo-precisam-de-um-lar",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6477324/1795226883.112.jpg",
-      "description": "Um incêndio destruiu a casa adaptada onde moravam Inácio, idoso, e o filho Paulo, pessoa com deficiência. Eles saíram ilesos, mas perderam tudo.",
-      "raised": 3345.0,
-      "goal": 54000,
-      "recurring": false,
-      "supporters": 30,
-      "featured": false,
-      "pix": "6477324@vakinha.com.br"
-    },
-    {
-      "id": "todos-pela-eroni-stangherlin-um-novo-recomeco",
-      "title": "Dona Eroni, 84 anos, atingida pelo desastre em Tupanciretã",
-      "organizer": "Ediane Guarize",
-      "location": "Tupanciretã/RS",
-      "category": "emergencias",
-      "tags": [
-        "emergencias"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/todos-pela-eroni-stangherlin-um-novo-recomeco",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6497099/1795784634.996.jpg",
-      "description": "Aos 84 anos, Eroni teve a vida virada pelo desastre que atingiu Tupanciretã. A corrente de solidariedade ajuda no recomeço.",
-      "raised": 800.0,
-      "goal": 10000,
-      "recurring": false,
-      "supporters": 11,
-      "featured": false,
-      "pix": "6497099@vakinha.com.br"
-    },
-    {
-      "id": "uma-arvore-atingiu-o-cadi-ajude-nos-a-reconstruir",
-      "title": "Árvore caiu sobre o CADI Fazenda",
-      "organizer": "CADI Fazenda",
-      "location": "Fazenda Rio Grande/PR",
-      "category": "emergencias",
-      "tags": [
-        "emergencias"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/uma-arvore-atingiu-o-cadi-ajude-nos-a-reconstruir",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6419204/1793213342.966.jpg",
-      "description": "Há 32 anos o CADI defende crianças e adolescentes em Fazenda Rio Grande. Uma árvore caiu e danificou parte da sede, que precisa ser reconstruída.",
-      "raised": 721.15,
-      "goal": 30000,
-      "recurring": false,
-      "supporters": 12,
-      "featured": false,
-      "pix": "6419204@vakinha.com.br"
-    },
-    {
-      "id": "incendio-destruiu-a-casa-da-minha-mae-precisamos-de-ajuda-clara-maria-gomes-freire",
-      "title": "Incêndio destruiu a casa da Deilza",
-      "organizer": "Clara",
-      "location": "São Paulo/SP",
-      "category": "moradia",
-      "tags": [
-        "moradia"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/incendio-destruiu-a-casa-da-minha-mae-precisamos-de-ajuda-clara-maria-gomes-freire",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6477991/1795276038.799.jpg",
-      "description": "O fogo se espalhou pela casa da Deilza, no Jardim Piratininga, e levou móveis, eletrodomésticos, roupas e documentos. A família reconstrói o lar.",
-      "raised": 8274.02,
-      "goal": 25000,
-      "recurring": false,
-      "supporters": 164,
-      "featured": false,
-      "pix": "6477991@vakinha.com.br"
-    },
-    {
-      "id": "reconstrucao-do-nosso-lar-apos-o-incendio",
-      "title": "Reconstrução do lar depois do incêndio",
-      "organizer": "Grazi",
-      "location": "Brasil",
-      "category": "moradia",
-      "tags": [
-        "moradia"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/reconstrucao-do-nosso-lar-apos-o-incendio",
-      "image": "https://static.vakinha.com.br/static/v4/vaquinha_default.png",
-      "description": "Um incêndio destruiu metade da casa da mãe e do padrasto da Grazi, com móveis e eletrodomésticos. A vaquinha paga a reforma da estrutura.",
-      "raised": 2275.0,
-      "goal": 10000,
-      "recurring": false,
-      "supporters": 22,
-      "featured": false,
-      "pix": "6498752@vakinha.com.br"
-    },
-    {
-      "id": "um-novo-telhado-para-celio-e-ines",
-      "title": "Um novo telhado para Célio e Inês",
-      "organizer": "Adriana Mariano",
-      "location": "Itapetininga/SP",
-      "category": "moradia",
-      "tags": [
-        "moradia"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/um-novo-telhado-para-celio-e-ines",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6496459/1795744807.37.jpg",
-      "description": "O telhado da casa do casal de idosos Célio e Inês desabou por completo. A família arrecada para reconstruí-lo.",
-      "raised": 400.0,
-      "goal": 12000,
-      "recurring": false,
-      "supporters": 3,
-      "featured": false,
-      "pix": "6496459@vakinha.com.br"
-    },
-    {
-      "id": "ajuda-para-comprar-o-colchao-das-criancas",
-      "title": "Colchões para a cama das crianças",
-      "organizer": "Carol Flessak",
-      "location": "Brasil",
-      "category": "moradia",
-      "tags": [
-        "moradia"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/ajuda-para-comprar-o-colchao-das-criancas",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6490743/1ccb4870-692c-4b03-8fa3-78116e6040e5.jpeg",
-      "description": "Mãe solo de duas crianças pequenas, Carol montou um treliche no único quarto da casa e precisa dos colchões para os filhos terem a própria cama.",
-      "raised": 320.0,
-      "goal": 800,
-      "recurring": false,
-      "supporters": 8,
-      "featured": false,
-      "pix": "6490743@vakinha.com.br"
-    },
-    {
-      "id": "reconstruindo-a-casa-do-lianderson",
-      "title": "Lianderson perdeu tudo na enchente",
-      "organizer": "Lianderson",
-      "location": "Ampére/PR",
-      "category": "moradia",
-      "tags": [
-        "moradia"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/reconstruindo-a-casa-do-lianderson",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6493406/1795644119.928.jpg",
-      "description": "A enchente de 24 de novembro em Ampére invadiu a casa do Lianderson, que perdeu móveis, roupas e eletrodomésticos.",
-      "raised": 355.0,
-      "goal": 10000,
-      "recurring": false,
-      "supporters": 8,
-      "featured": false,
-      "pix": "6493406@vakinha.com.br"
-    },
-    {
-      "id": "uma-ajuda-para-recomecar-depois-de-um-incendio",
-      "title": "Recomeço depois de um incêndio na cozinha",
-      "organizer": "Claudia",
-      "location": "Campinas/SP",
-      "category": "moradia",
-      "tags": [
-        "moradia"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/uma-ajuda-para-recomecar-depois-de-um-incendio",
-      "image": "https://static.vakinha.com.br/static/v4/vaquinha_default.png",
-      "description": "O fogo começou no cooktop e a família saiu a tempo. Agora precisa avaliar a estrutura, refazer a instalação e repor o que perdeu.",
-      "raised": 1061.42,
-      "goal": 3300,
-      "recurring": false,
-      "supporters": 6,
-      "featured": false,
-      "pix": "6491665@vakinha.com.br"
-    },
-    {
-      "id": "ajude-a-escola-azevedo-jr-ir-para-jornada-de-foguetes-rj",
-      "title": "Escola pública de Santos na Jornada de Foguetes",
-      "organizer": "APM da EE Azevedo Júnior",
-      "location": "Santos/SP",
-      "category": "educacao",
-      "tags": [
-        "educacao"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/ajude-a-escola-azevedo-jr-ir-para-jornada-de-foguetes-rj",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6420049/1793215944.764.jpg",
-      "description": "Alunos de uma escola estadual de Santos construíram foguetes e foram classificados para a Jornada de Foguetes em Barra do Piraí (RJ). Faltam as despesas da viagem.",
-      "raised": 4210.0,
-      "goal": 6000,
-      "recurring": false,
-      "supporters": 39,
-      "featured": true,
-      "pix": "6420049@vakinha.com.br"
-    },
-    {
-      "id": "ajuda-solidaria-para-levar-estudantes-indigenas-a-unila-para-apresentar-trabalhos-academicos",
-      "title": "Estudantes indígenas apresentam pesquisas na UNILA",
-      "organizer": "Rosiene de Souza Cruz",
-      "location": "Santarém/PA",
-      "category": "educacao",
-      "tags": [
-        "educacao"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/ajuda-solidaria-para-levar-estudantes-indigenas-a-unila-para-apresentar-trabalhos-academicos",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6401867/1792519120.894.jpg",
-      "description": "Sete estudantes indígenas do Baixo Tapajós vão apresentar trabalhos acadêmicos na UNILA, em Foz do Iguaçu, e precisam de ajuda com a viagem.",
-      "raised": 200.0,
-      "goal": 15000,
-      "recurring": false,
-      "supporters": 3,
-      "featured": false,
-      "pix": "6401867@vakinha.com.br"
-    },
-    {
-      "id": "notebook-para-estudante-do-iel-unicamp",
-      "title": "Notebook para uma estudante de Letras da Unicamp",
-      "organizer": "Colegas do IEL-Unicamp",
-      "location": "Brasil",
-      "category": "educacao",
-      "tags": [
-        "educacao"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/notebook-para-estudante-do-iel-unicamp",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6418965/1793188210.28.jpg",
-      "description": "Colegas do IEL-Unicamp se uniram para comprar um notebook para uma estudante de Letras que depende da bolsa auxílio.",
-      "raised": 1105.0,
-      "goal": 2000,
-      "recurring": false,
-      "supporters": 6,
-      "featured": false,
-      "pix": "6418965@vakinha.com.br"
-    },
-    {
-      "id": "vaquinha-para-estudantes-de-mestrado-da-ufci-rj-na-wre-2026",
-      "title": "Mestrandos da UFCI-RJ numa conferência científica",
-      "organizer": "Luiz Felipe Fonseca",
-      "location": "Brasil",
-      "category": "educacao",
-      "tags": [
-        "educacao"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/vaquinha-para-estudantes-de-mestrado-da-ufci-rj-na-wre-2026",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6453114/1794392638.86.jpg",
-      "description": "Dois mestrandos tiveram um artigo aceito na conferência WRE 2026, em João Pessoa, mas a instituição não cobre as passagens.",
-      "raised": 3155.0,
-      "goal": 7000,
-      "recurring": false,
-      "supporters": 19,
-      "featured": false,
-      "pix": "6453114@vakinha.com.br"
-    },
-    {
-      "id": "me-ajude-a-continuar-meu-sonho-de-ser-medico",
-      "title": "Daniel não quer interromper o curso de Medicina",
-      "organizer": "Daniel Borges",
-      "location": "Ponta Porã/MS",
-      "category": "educacao",
-      "tags": [
-        "educacao"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/me-ajude-a-continuar-meu-sonho-de-ser-medico",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6484938/1795413652.763.jpg",
-      "description": "Daniel está no 4º ano de Medicina e passa por um momento financeiro difícil. A ajuda evita que ele tranque o curso.",
-      "raised": 895.0,
-      "goal": 8000,
-      "recurring": false,
-      "supporters": 17,
-      "featured": false,
-      "pix": "6484938@vakinha.com.br"
-    },
-    {
-      "id": "campanha-para-obras-oficina-escola-as-maos-de-luz",
-      "title": "Obras na Oficina Escola As Mãos de Luz",
-      "organizer": "Kássia Senna",
-      "location": "Brasil",
-      "category": "educacao",
-      "tags": [
-        "educacao"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/campanha-para-obras-oficina-escola-as-maos-de-luz",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6465667/cb795fd2-5656-4ede-89a1-c14f82128837.jpeg",
-      "description": "Infiltrações e goteiras prejudicam o espaço da Oficina Escola As Mãos de Luz. A obra recupera a laje e cria um mezanino.",
-      "raised": 1804.0,
-      "goal": 20000,
-      "recurring": false,
-      "supporters": 13,
-      "featured": false,
-      "pix": "6465667@vakinha.com.br"
-    },
-    {
-      "id": "meu-proximo-passo-musical",
-      "title": "O próximo passo musical de Aércio",
-      "organizer": "Aércio Medina",
-      "location": "Brasil",
-      "category": "arte",
-      "tags": [
-        "arte"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/meu-proximo-passo-musical",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6436191/A310839A-DC6C-4798-9F6C-A9325D9DBF2A.png",
-      "description": "Saxofonista com quase 30 anos de música, Aércio quer comprar um novo instrumento para ampliar o trabalho. Está perto da meta.",
-      "raised": 5956.01,
-      "goal": 7000,
-      "recurring": false,
-      "supporters": 38,
-      "featured": false,
-      "pix": "6436191@vakinha.com.br"
-    },
-    {
-      "id": "ajude-a-caixa-de-musica-a-comprar-um-contrabaixo-acustico-para-a-orquestra",
-      "title": "Um contrabaixo para a orquestra da Caixa de Música",
-      "organizer": "Hélio da Silva Júnior",
-      "location": "Macaé/RJ",
-      "category": "arte",
-      "tags": [
-        "arte"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/ajude-a-caixa-de-musica-a-comprar-um-contrabaixo-acustico-para-a-orquestra",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6471931/1794998003.227.jpg",
-      "description": "A Caixa de Música ensina música e prática de orquestra a crianças e adolescentes dos bairros Malvinas e Botafogo, em Macaé, e precisa de um contrabaixo acústico.",
-      "raised": 1545.0,
-      "goal": 7000,
-      "recurring": false,
-      "supporters": 21,
-      "featured": false,
-      "pix": "6471931@vakinha.com.br"
-    },
-    {
-      "id": "ajude-a-orquestra-jovem-do-teatro-sao-pedro",
-      "title": "Orquestra Jovem do Theatro São Pedro",
-      "organizer": "Renata Hofmann",
-      "location": "Brasil",
-      "category": "arte",
-      "tags": [
-        "arte"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/ajude-a-orquestra-jovem-do-teatro-sao-pedro",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6434958/4334BAC0-5494-4302-9A50-8BD7E3A20D51.jpg",
-      "description": "A campanha une literatura e música erudita para apoiar a Orquestra Jovem do Theatro São Pedro e a formação de jovens músicos.",
-      "raised": 5920.0,
-      "goal": 20000,
-      "recurring": false,
-      "supporters": 33,
-      "featured": true,
-      "pix": "orquestra@vakinha.com.br"
-    },
-    {
-      "id": "novo-projeto-musical-susana-nene",
-      "title": "Novo projeto musical de Susana Nenê",
-      "organizer": "Susana Goularte",
-      "location": "São Paulo/SP",
-      "category": "arte",
-      "tags": [
-        "arte"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/novo-projeto-musical-susana-nene",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6477691/1795185417.687.jpg",
-      "description": "Artistas independentes preparam um novo projeto musical para 2027 e contam com o público para tirá-lo do papel.",
-      "raised": 2776.65,
-      "goal": 15000,
-      "recurring": false,
-      "supporters": 53,
-      "featured": false,
-      "pix": "6477691@vakinha.com.br"
-    },
-    {
-      "id": "um-novo-capitulo-lia-noa",
-      "title": "Segunda edição do livro de Lia Noa",
-      "organizer": "Lia Noa",
-      "location": "Itabuna/BA",
-      "category": "arte",
-      "tags": [
-        "arte"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/um-novo-capitulo-lia-noa",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6480098/1795746617.618.jpg",
-      "description": "Escritora independente de Itabuna, Lia Noa quer lançar a segunda edição do livro Me Perdi nos Personagens.",
-      "raised": 185.0,
-      "goal": 2550,
-      "recurring": false,
-      "supporters": 10,
-      "featured": false,
-      "pix": "6480098@vakinha.com.br"
-    },
-    {
-      "id": "tdf-crew-um-pc-novo-para-criar-mais-arte",
-      "title": "Um computador novo para o grafiteiro Lino339",
-      "organizer": "Liêvin da Rocha Santana",
-      "location": "Rio de Janeiro/RJ",
-      "category": "arte",
-      "tags": [
-        "arte"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/tdf-crew-um-pc-novo-para-criar-mais-arte",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6473822/1795041287.678.jpg",
-      "description": "Lino339, artista de graffiti e desenho digital, monta peça por peça um computador para continuar criando, editando e fazendo lives.",
-      "raised": 258.79,
-      "goal": 8000,
-      "recurring": false,
-      "supporters": 6,
-      "featured": false,
-      "pix": "6473822@vakinha.com.br"
-    },
-    {
-      "id": "ajude-o-atleta-pedro-a-realizar-seu-sonho-de-guaira-a-o-praia-clube",
-      "title": "Pedro, do vôlei de Guaíra, na seletiva do Praia Clube",
-      "organizer": "Marcia Regina dos Santos",
-      "location": "Guaíra/PR",
-      "category": "esporte",
-      "tags": [
-        "esporte"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/ajude-o-atleta-pedro-a-realizar-seu-sonho-de-guaira-a-o-praia-clube",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6454197/1794419863.593.jpg",
-      "description": "O jogador de vôlei Pedro Emanuel passou para a 2ª fase da seletiva do Praia Clube, em Uberlândia, e precisa de viagem, hospedagem e alimentação.",
-      "raised": 685.0,
-      "goal": 3000,
-      "recurring": false,
-      "supporters": 12,
-      "featured": false,
-      "pix": "6454197@vakinha.com.br"
-    },
-    {
-      "id": "rumo-a-lima-ajude-um-atleta-a-representar-o-brasil",
-      "title": "Pedro Manoel na Seleção de Handebol de Areia",
-      "organizer": "Pedro Manoel",
-      "location": "Brasil",
-      "category": "esporte",
-      "tags": [
-        "esporte"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/rumo-a-lima-ajude-um-atleta-a-representar-o-brasil",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6441910/2d851aaa-fe48-4ddd-81bf-37f035d721e9.jpeg",
-      "description": "Convocado para a Seleção Brasileira de Handebol de Areia, Pedro vai competir em Lima, no Peru, de 1 a 6 de dezembro.",
-      "raised": 1540.0,
-      "goal": 7000,
-      "recurring": false,
-      "supporters": 14,
-      "featured": true,
-      "pix": "6441910@vakinha.com.br"
-    },
-    {
-      "id": "ajude-um-jovem-atleta-do-sertao-a-realizar-o-sonho-de-representar-o-brasil",
-      "title": "Marcos Henrique, corredor do Sertão da Paraíba",
-      "organizer": "Marcos Henrique",
-      "location": "Brasil",
-      "category": "esporte",
-      "tags": [
-        "esporte"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/ajude-um-jovem-atleta-do-sertao-a-realizar-o-sonho-de-representar-o-brasil",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6442025/1794056374.094.jpg",
-      "description": "Aos 17 anos, Marcos Henrique saiu de Monte Horebe e encontrou na corrida sua paixão. Agora busca recursos para representar o estado.",
-      "raised": 2000.0,
-      "goal": 5000,
-      "recurring": false,
-      "supporters": 31,
-      "featured": false,
-      "pix": "6442025@vakinha.com.br"
-    },
-    {
-      "id": "ajude-o-atleta-arthur-correia",
-      "title": "Arthur quer voltar às quadras de basquete",
-      "organizer": "Thainá",
-      "location": "Brasil",
-      "category": "esporte",
-      "tags": [
-        "esporte"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/ajude-o-atleta-arthur-correia",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6443150/1794086057.578.jpg",
-      "description": "O jogador de basquete Arthur rompeu o ligamento cruzado do joelho e precisa de cirurgia e fisioterapia para voltar a jogar.",
-      "raised": 2140.0,
-      "goal": 25000,
-      "recurring": false,
-      "supporters": 26,
-      "featured": false,
-      "pix": "6443150@vakinha.com.br"
-    },
-    {
-      "id": "ajuda-ao-atleta-de-karate-leonan",
-      "title": "Leonan num campeonato de karatê no Rio",
-      "organizer": "Débora de Jesus Santos",
-      "location": "Brasil",
-      "category": "esporte",
-      "tags": [
-        "esporte"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/ajuda-ao-atleta-de-karate-leonan",
-      "image": "https://static.vakinha.com.br/static/v4/vaquinha_default.png",
-      "description": "O jovem carateca Leonan vai representar sua comunidade num campeonato no Rio de Janeiro e precisa da viagem e da inscrição.",
-      "raised": 905.0,
-      "goal": 2000,
-      "recurring": false,
-      "supporters": 16,
-      "featured": false,
-      "pix": "6385190@vakinha.com.br"
-    },
-    {
-      "id": "um-sonho-nao-se-realiza-sozinha",
-      "title": "Elisa, 12 anos, no Mundial de Jiu-Jitsu",
-      "organizer": "Vitória Quevedo",
-      "location": "Porto Alegre/RS",
-      "category": "esporte",
-      "tags": [
-        "esporte"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/um-sonho-nao-se-realiza-sozinha",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6456633/1794500273.101.jpg",
-      "description": "A atleta Elisa, de 12 anos, vai representar Porto Alegre no Mundial de Jiu-Jitsu em São Paulo, de 3 a 5 de dezembro.",
-      "raised": 725.0,
-      "goal": 3500,
-      "recurring": false,
-      "supporters": 20,
-      "featured": false,
-      "pix": "6456633@vakinha.com.br"
-    },
-    {
-      "id": "doacoes-lar-de-idosos-santana",
-      "title": "Jornada de Afeto no Lar de Idosos Santana",
-      "organizer": "Isabella Vilela Dias",
-      "location": "Montes Claros/MG",
-      "category": "idosos",
-      "tags": [
-        "idosos"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/doacoes-lar-de-idosos-santana",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6462043/1794700290.543.jpg",
-      "description": "Estudantes de Medicina arrecadam fraldas, camisolas e itens de cuidado para os moradores do Lar de Idosos Santana.",
-      "raised": 530.0,
-      "goal": 1000,
-      "recurring": false,
-      "supporters": 9,
-      "featured": false,
-      "pix": "6462043@vakinha.com.br"
-    },
-    {
-      "id": "ajude-a-milly-com-seu-tratamento-cardiaco-e-renal",
-      "title": "Lar de Idosos Mãos Amigas precisa de ajuda",
-      "organizer": "Lar de Idosos Mãos Amigas",
-      "location": "Brasil",
-      "category": "idosos",
-      "tags": [
-        "idosos"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/ajude-a-milly-com-seu-tratamento-cardiaco-e-renal",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6441748/1794733557.045.jpg",
-      "description": "O Lar Mãos Amigas arrecada para higiene, fraldas geriátricas, roupas e alimentação dos idosos que vivem lá.",
-      "raised": 1615.16,
-      "goal": 18500,
-      "recurring": false,
-      "supporters": 23,
-      "featured": false,
-      "pix": "6441748@vakinha.com.br"
-    },
-    {
-      "id": "ajude-os-idosos-do-lar-dos-velhinhos-sao-jose-neste-verao",
-      "title": "Pedidos dos moradores do Lar dos Velhinhos São José",
-      "organizer": "Ariel Erick",
-      "location": "Barra Mansa/RJ",
-      "category": "idosos",
-      "tags": [
-        "idosos"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/ajude-os-idosos-do-lar-dos-velhinhos-sao-jose-neste-verao",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6426265/1794598271.393.jpg",
-      "description": "Os próprios moradores do lar, em Barra Mansa, contaram o que faria diferença: uma TV maior, poltronas novas e mais conforto no verão.",
-      "raised": 100.0,
-      "goal": 34822.48,
-      "recurring": false,
-      "supporters": 3,
-      "featured": false,
-      "pix": "6426265@vakinha.com.br"
-    },
-    {
-      "id": "tratamento-vovo-zelao",
-      "title": "Vovô Zelão quer voltar a andar",
-      "organizer": "Danielle Rodrigues Costa",
-      "location": "São Paulo/SP",
-      "category": "idosos",
-      "tags": [
-        "idosos"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/tratamento-vovo-zelao",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6485768/1795447672.427.jpg",
-      "description": "Zelão criou a neta como filha e agora precisa de tratamento para voltar a andar. A família pede ajuda com fisioterapia e cuidados.",
-      "raised": 1373.8,
-      "goal": 25000,
-      "recurring": false,
-      "supporters": 20,
-      "featured": true,
-      "pix": "6485768@vakinha.com.br"
-    },
-    {
-      "id": "ajuda-para-compra-de-aparelho-de-audicao-priscila-paes",
-      "title": "Aparelho auditivo para a dona Noemia, 83 anos",
-      "organizer": "Priscila Paes",
-      "location": "Lages/SC",
-      "category": "idosos",
-      "tags": [
-        "idosos"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/ajuda-para-compra-de-aparelho-de-audicao-priscila-paes",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6487000/1795486620.002.jpg",
-      "description": "Aos 83 anos, Noemia quer voltar a ouvir a família e participar das conversas. A vaquinha compra o aparelho auditivo.",
-      "raised": 2000.0,
-      "goal": 13500,
-      "recurring": false,
-      "supporters": 27,
-      "featured": false,
-      "pix": "6487000@vakinha.com.br"
-    },
-    {
-      "id": "ajuda-para-pessoa-idosa-acamada",
-      "title": "Recuperação da dona Vera depois do AVC",
-      "organizer": "Carlos Vinicius dos Santos",
-      "location": "Brasil",
-      "category": "idosos",
-      "tags": [
-        "idosos"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/ajuda-para-pessoa-idosa-acamada",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6463997/1794761873.555.jpg",
-      "description": "Depois de um AVC, Vera perdeu os movimentos do lado esquerdo e faz fisioterapia. A ajuda paga remédios, terapia e uma cama adequada.",
-      "raised": 690.0,
-      "goal": 4000,
-      "recurring": false,
-      "supporters": 13,
-      "featured": false,
-      "pix": "6463997@vakinha.com.br"
-    },
-    {
-      "id": "benjamim-precisa-de-uma-nova-cadeira-de-rodas",
-      "title": "Uma nova cadeira de rodas para o Benjamim",
-      "organizer": "Vanessa Gomes",
-      "location": "Salvador/BA",
-      "category": "inclusao",
-      "tags": [
-        "inclusao"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/benjamim-precisa-de-uma-nova-cadeira-de-rodas",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6438797/1793937219.089.jpg",
-      "description": "Benjamim tem 14 anos, nasceu prematuro e precisa de uma cadeira nova, mais confortável e adequada ao seu tamanho.",
-      "raised": 8379.66,
-      "goal": 12000,
-      "recurring": false,
-      "supporters": 91,
-      "featured": true,
-      "pix": "6438797@vakinha.com.br"
-    },
-    {
-      "id": "minha-autonomia-sobre-rodas-ajude-tony-a-conquistar-sua-cadeira-eletrica",
-      "title": "Autonomia sobre rodas para o Tony",
-      "organizer": "Tony Matos",
-      "location": "Salvador/BA",
-      "category": "inclusao",
-      "tags": [
-        "inclusao"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/minha-autonomia-sobre-rodas-ajude-tony-a-conquistar-sua-cadeira-eletrica",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6482556/1795372573.274.jpg",
-      "description": "Tony convive com a ataxia de Friedreich e depende da cadeira de rodas. Uma cadeira motorizada devolve parte da sua liberdade.",
-      "raised": 4085.0,
-      "goal": 11600,
-      "recurring": false,
-      "supporters": 28,
-      "featured": false,
-      "pix": "6482556@vakinha.com.br"
-    },
-    {
-      "id": "protese-de-atleta-para-o-kleberton",
-      "title": "Prótese de atleta para o Kleverton",
-      "organizer": "Luciléia (professora)",
-      "location": "Praia Grande/SP",
-      "category": "inclusao",
-      "tags": [
-        "inclusao"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/protese-de-atleta-para-o-kleberton",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6409004/1792781219.716.jpg",
-      "description": "Kleverton perdeu o pé esquerdo num acidente em maio e sonha ser jogador de futebol. Ele precisa de uma prótese esportiva.",
-      "raised": 2539.59,
-      "goal": 30000,
-      "recurring": false,
-      "supporters": 55,
-      "featured": false,
-      "pix": "6409004@vakinha.com.br"
-    },
-    {
-      "id": "cadeira-de-rodas-e-ortese-para-o-italo",
-      "title": "Cadeira de rodas e órtese para o Italo",
-      "organizer": "Aline Cristina",
-      "location": "Uberlândia/MG",
-      "category": "inclusao",
-      "tags": [
-        "inclusao"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/cadeira-de-rodas-e-ortese-para-o-italo",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6469356/1794964269.207.jpg",
-      "description": "Italo Samuel tem paralisia cerebral e precisa de uma cadeira de rodas e de uma órtese para o dia a dia.",
-      "raised": 1703.0,
-      "goal": 5000,
-      "recurring": false,
-      "supporters": 29,
-      "featured": false,
-      "pix": "6469356@vakinha.com.br"
-    },
-    {
-      "id": "nova-cadeira-de-rodas-adaptada-erick-lucas",
-      "title": "Cadeira adaptada para o Erick Lucas",
-      "organizer": "Edna Cunha",
-      "location": "Atibaia/SP",
-      "category": "inclusao",
-      "tags": [
-        "inclusao"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/nova-cadeira-de-rodas-adaptada-erick-lucas",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6489849/1795550099.936.jpg",
-      "description": "Erick tem quase 14 anos, nasceu com espinha bífida e hoje sente dores com a cadeira atual. Ele precisa de uma cadeira adaptada.",
-      "raised": 4240.0,
-      "goal": 8300,
-      "recurring": false,
-      "supporters": 42,
-      "featured": false,
-      "pix": "6489849@vakinha.com.br"
-    },
-    {
-      "id": "ajude-o-alex-a-realizar-o-sonho-da-cirurgia-bilateral-do-implante-coclear",
-      "title": "Alex e o implante coclear bilateral",
-      "organizer": "Alex",
-      "location": "Brasil",
-      "category": "inclusao",
-      "tags": [
-        "inclusao"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/ajude-o-alex-a-realizar-o-sonho-da-cirurgia-bilateral-do-implante-coclear",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6474407/1795055154.688.jpg",
-      "description": "Professor de Libras, Alex tem a cirurgia de implante coclear bilateral marcada para 9 de dezembro e precisa cobrir os custos extras.",
-      "raised": 705.0,
-      "goal": 2000,
-      "recurring": false,
-      "supporters": 10,
-      "featured": false,
-      "pix": "6474407@vakinha.com.br"
-    },
-    {
-      "id": "ajuda-comunidade-450-itapema",
-      "title": "Fim de ano feliz na Comunidade 450",
-      "organizer": "Anselmo e Marquinhos",
-      "location": "Itapema/SC",
-      "category": "comunidades",
-      "tags": [
-        "comunidades"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/ajuda-comunidade-450-itapema",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6478788/1795209743.625.jpg",
-      "description": "Voluntários querem levar uma cesta de Natal a cerca de 1.000 famílias da Comunidade 450, em Itapema.",
-      "raised": 15355.47,
-      "goal": 100000,
-      "recurring": false,
-      "supporters": 45,
-      "featured": true,
-      "pix": "6478788@vakinha.com.br"
-    },
-    {
-      "id": "projeto-social-brilha-estrela-samuel-alvarenga",
-      "title": "Projeto Social Brilha Estrela",
-      "organizer": "Samuel Alvarenga",
-      "location": "Brasil",
-      "category": "comunidades",
-      "tags": [
-        "comunidades"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/projeto-social-brilha-estrela-samuel-alvarenga",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6468916/1794916140.134.jpg",
-      "description": "O projeto prepara um dia especial de Natal, em 13 de dezembro, com presentes e carinho para crianças de comunidades carentes.",
-      "raised": 524.0,
-      "goal": 2000,
-      "recurring": false,
-      "supporters": 15,
-      "featured": false,
-      "pix": "6468916@vakinha.com.br"
-    },
-    {
-      "id": "projeto-social-de-arquitetura",
-      "title": "Arquitetura que Acolhe",
-      "organizer": "Mari",
-      "location": "Itaquaquecetuba/SP",
-      "category": "comunidades",
-      "tags": [
-        "comunidades"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/projeto-social-de-arquitetura",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6452297/1794357571.259.jpg",
-      "description": "Estudantes de Arquitetura voluntários vão reformar os ambientes da Associação Antialcoólica de Itaquaquecetuba.",
-      "raised": 746.54,
-      "goal": 1200,
-      "recurring": false,
-      "supporters": 17,
-      "featured": false,
-      "pix": "6452297@vakinha.com.br"
-    },
-    {
-      "id": "lar-de-novo-familias-atipicas-de-tupancireta",
-      "title": "Lar de Novo: famílias atípicas de Tupanciretã",
-      "organizer": "Famílias atípicas desabrigadas",
-      "location": "Brasil",
-      "category": "comunidades",
-      "tags": [
-        "comunidades"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/lar-de-novo-familias-atipicas-de-tupancireta",
-      "image": "https://static.vakinha.com.br/static/v4/vaquinha_default.png",
-      "description": "Famílias com pessoas autistas perderam a casa no desastre de Tupanciretã. A campanha reconstrói ambientes seguros e previsíveis para elas.",
-      "raised": 3975.0,
-      "goal": 30000,
-      "recurring": false,
-      "supporters": 33,
-      "featured": false,
-      "pix": "6482858@vakinha.com.br"
-    },
-    {
-      "id": "levando-o-espirito-do-natal-a-comunidade",
-      "title": "Ceia e brinquedos para 300 famílias",
-      "organizer": "Lorenzo Luis",
-      "location": "Brasil",
-      "category": "comunidades",
-      "tags": [
-        "comunidades"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/levando-o-espirito-do-natal-a-comunidade",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6439798/1794082081.939.jpg",
-      "description": "No ano passado, Lorenzo levou ceia a 100 famílias da comunidade onde cresceu. Neste Natal a meta é chegar a 300 famílias.",
-      "raised": 602.0,
-      "goal": 5000,
-      "recurring": false,
-      "supporters": 12,
-      "featured": false,
-      "pix": "6439798@vakinha.com.br"
-    },
-    {
-      "id": "tatames-infantil-para-comunidade-comunitaria-sao-judas-tadeu",
-      "title": "Tatames para o jiu-jitsu infantil em Água Branca",
-      "organizer": "Josy",
-      "location": "Água Branca/PI",
-      "category": "comunidades",
-      "tags": [
-        "comunidades"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/tatames-infantil-para-comunidade-comunitaria-sao-judas-tadeu",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6395102/1792169715.864.jpg",
-      "description": "Trinta crianças da Comunidade São Judas Tadeu, no Piauí, querem treinar jiu-jitsu, mas o projeto ainda não tem tatames.",
-      "raised": 318.5,
-      "goal": 5000,
-      "recurring": false,
-      "supporters": 24,
-      "featured": false,
-      "pix": "6395102@vakinha.com.br"
-    },
-    {
-      "id": "natal-sem-fome-ajude-nos-a-doar-cestas-basicas-lucas-everton",
-      "title": "Natal sem fome: cestas básicas para famílias",
-      "organizer": "Lucas Everton",
-      "location": "Brasil",
-      "category": "fome",
-      "tags": [
-        "fome"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/natal-sem-fome-ajude-nos-a-doar-cestas-basicas-lucas-everton",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6464156/1794765757.007.jpg",
-      "description": "Um grupo de amigos se uniu para montar e entregar cestas básicas a famílias que passam dificuldade neste fim de ano.",
-      "raised": 111.0,
-      "goal": 3000,
-      "recurring": false,
-      "supporters": 5,
-      "featured": true,
-      "pix": "6464156@vakinha.com.br"
-    },
-    {
-      "id": "campanha-de-doacao-de-cestas-basicas-para-os-terceirizados",
-      "title": "Cestas básicas para 110 trabalhadores terceirizados",
-      "organizer": "Suellen Carina",
-      "location": "Brasil",
-      "category": "fome",
-      "tags": [
-        "fome"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/campanha-de-doacao-de-cestas-basicas-para-os-terceirizados",
-      "image": "https://static.vakinha.com.br/static/v4/vaquinha_default.png",
-      "description": "Colegas arrecadam cestas de Natal para os profissionais de limpeza, manutenção, recepção e copa que trabalham com eles todos os dias.",
-      "raised": 460.0,
-      "goal": 35000,
-      "recurring": false,
-      "supporters": 5,
-      "featured": false,
-      "pix": "6475744@vakinha.com.br"
-    },
-    {
-      "id": "cestas-basicas-rafael-britto-dutra",
-      "title": "Dutracast: 10 cestas para 10 famílias",
-      "organizer": "Rafael Dutra",
-      "location": "Brasil",
-      "category": "fome",
-      "tags": [
-        "fome"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/cestas-basicas-rafael-britto-dutra",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6349469/1789989715.283.jpg",
-      "description": "O podcast Dutracast transforma sua audiência em rede de solidariedade e quer doar 10 cestas básicas a famílias que precisam.",
-      "raised": 300.0,
-      "goal": 1600,
-      "recurring": false,
-      "supporters": 7,
-      "featured": false,
-      "pix": "6349469@vakinha.com.br"
-    },
-    {
-      "id": "vaquinha-solidaria-em-prol-das-cestas-basicas",
-      "title": "Cestas básicas antes do Natal",
-      "organizer": "Caroline Marcondes",
-      "location": "Brasil",
-      "category": "fome",
-      "tags": [
-        "fome"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/vaquinha-solidaria-em-prol-das-cestas-basicas",
-      "image": "https://static.vakinha.com.br/static/v4/vaquinha_default.png",
-      "description": "Arrecadação para comprar e doar cestas básicas a famílias carentes antes do Natal.",
-      "raised": 1155.0,
-      "goal": 5000,
-      "recurring": false,
-      "supporters": 20,
-      "featured": false,
-      "pix": "6447561@vakinha.com.br"
-    },
-    {
-      "id": "cesta-basica-pro-natal-hederson-emanuel-machado",
-      "title": "Kleytinho leva alimento a famílias no Natal",
-      "organizer": "Heder Machado",
-      "location": "Itumirim/MG",
-      "category": "fome",
-      "tags": [
-        "fome"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/cesta-basica-pro-natal-hederson-emanuel-machado",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6469474/267DB7F0-A5A3-42C4-BFAD-53D45D0E6883.png",
-      "description": "O humorista Heder Machado, o Kleytinho, quer levar alimentos às famílias que mais precisam neste Natal.",
-      "raised": 65.5,
-      "goal": 2500,
-      "recurring": false,
-      "supporters": 10,
-      "featured": false,
-      "pix": "6469474@vakinha.com.br"
-    },
-    {
-      "id": "parceiro-do-pao-do-povo-da-rua",
-      "title": "Pão do Povo da Rua",
-      "organizer": "Instituto de Pesquisa da Cozinha e da Cultura Brasileira",
-      "location": "São Paulo/SP",
-      "category": "fome",
-      "tags": [
-        "fome"
-      ],
-      "platform": "Benfeitoria",
-      "url": "https://benfeitoria.com/projeto/parceiro-do-pao-do-povo-da-rua-yle",
-      "image": "https://usersfiles.nyc3.digitaloceanspaces.com/prod/projects_images/44834/1uzFhJdvYFKrLfuCh1PzYfE4NS49ina41tCojGKi.jpg",
-      "description": "O projeto produz 3.000 pães e bolinhos por dia e alimenta em média 1.200 pessoas em situação de rua em São Paulo. O apoio é por assinatura mensal.",
-      "raised": 9599.0,
-      "goal": 10000,
-      "recurring": true,
-      "supporters": 151,
-      "featured": false,
-      "pix": ""
-    },
-    {
-      "id": "bomba-de-incendio-para-a-brigada-voluntaria-da-chapada-diamantina",
-      "title": "Motobomba para a brigada da Chapada Diamantina",
-      "organizer": "C3-Floresta Meio Ambiente",
-      "location": "Lençóis/BA",
-      "category": "meioambiente",
-      "tags": [
-        "meioambiente"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/bomba-de-incendio-para-a-brigada-voluntaria-da-chapada-diamantina",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6442350/1794071293.467.jpg",
-      "description": "A Brigada de Resgate Ambiental de Lençóis precisa de uma motobomba portátil para combater os incêndios florestais na Chapada Diamantina.",
-      "raised": 9300.0,
-      "goal": 10500,
-      "recurring": false,
-      "supporters": 92,
-      "featured": true,
-      "pix": "6442350@vakinha.com.br"
-    },
-    {
-      "id": "instituto-goiabinha-salve-os-animais-silvestres-do-cerrado",
-      "title": "Instituto Goiabinha pelos animais silvestres do Cerrado",
-      "organizer": "Tatiane Lamann",
-      "location": "Araxá/MG",
-      "category": "meioambiente",
-      "tags": [
-        "meioambiente"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/instituto-goiabinha-salve-os-animais-silvestres-do-cerrado",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6328068/1789049536.777.jpg",
-      "description": "O Instituto Goiabinha cuida de animais silvestres do Cerrado e precisa se formalizar para continuar o trabalho.",
-      "raised": 350.0,
-      "goal": 4500,
-      "recurring": false,
-      "supporters": 6,
-      "featured": false,
-      "pix": "6328068@vakinha.com.br"
-    },
-    {
-      "id": "projeto-plantando-uma-educacao-ambiental",
-      "title": "Projeto Plantando uma Educação Ambiental",
-      "organizer": "Carlos Alberto",
-      "location": "Simões Filho/BA",
-      "category": "meioambiente",
-      "tags": [
-        "meioambiente"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/projeto-plantando-uma-educacao-ambiental",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6313132/1788450179.71.jpg",
-      "description": "Crianças de uma comunidade de Simões Filho aprendem sobre meio ambiente plantando árvores e cultivando hortas.",
-      "raised": 150.0,
-      "goal": 100000,
-      "recurring": false,
-      "supporters": 3,
-      "featured": false,
-      "pix": "6313132@vakinha.com.br"
-    },
-    {
-      "id": "poco-artesiano-comunidade-tijuco",
-      "title": "Poço artesiano para a comunidade do Tijuco",
-      "organizer": "Comunidade Tijuco",
-      "location": "Maués/AM",
-      "category": "meioambiente",
-      "tags": [
-        "meioambiente"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/poco-artesiano-comunidade-tijuco",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6475552/1795105376.988.jpg",
-      "description": "Com a estiagem, famílias da zona rural de Maués caminham longe para buscar água. Um poço artesiano resolve o problema.",
-      "raised": 1953.0,
-      "goal": 35000,
-      "recurring": false,
-      "supporters": 44,
-      "featured": false,
-      "pix": "6475552@vakinha.com.br"
-    },
-    {
-      "id": "sos-coopernova-cotia-recicla-ajude-a-conserta",
-      "title": "Um telhado para a Coopernova Cotia",
-      "organizer": "Coopernova Cotia Recicla",
-      "location": "Cotia, SP",
-      "category": "meioambiente",
-      "tags": [
-        "meioambiente",
-        "comunidades"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/sos-coopernova-cotia-recicla-ajude-a-consertar-nosso-telhado",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6406601/1792688724.453.jpg",
-      "description": "A única cooperativa de reciclagem legalizada de Cotia (SP) sustenta mais de 40 famílias e precisa consertar o telhado do galpão.",
-      "raised": 720.0,
-      "goal": 70000,
-      "recurring": false,
-      "supporters": 7,
-      "featured": false,
-      "pix": "6406601@vakinha.com.br"
-    },
-    {
-      "id": "ajude-a-proteger-quem-trabalha-pela-reciclage",
-      "title": "Segurança para os recicladores de Batatais",
-      "organizer": "ACOMAR",
-      "location": "Batatais, SP",
-      "category": "meioambiente",
-      "tags": [
-        "meioambiente",
-        "comunidades"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/ajude-a-proteger-quem-trabalha-pela-reciclagem-de-batatais",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6265178/1786537204.7.jpg",
-      "description": "A cooperativa ACOMAR precisa adequar o galpão às normas dos bombeiros para proteger quem trabalha com reciclagem.",
-      "raised": 1555.0,
-      "goal": 150000,
-      "recurring": false,
-      "supporters": 26,
-      "featured": false,
-      "pix": "6265178@vakinha.com.br"
-    },
-    {
-      "id": "ajuda-pare-a-cirurgia-da-fernanda",
-      "title": "Cirurgia da Fernanda, 14 anos",
-      "organizer": "Tainá Quadros",
-      "location": "Joinville/SC",
-      "category": "saude",
-      "tags": [
-        "saude"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/ajuda-pare-a-cirurgia-da-fernanda",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6467928/1794873372.34.jpg",
-      "description": "Fernanda, de 14 anos, tem um tumor de 14 cm no rim direito e precisa de uma cirurgia complexa.",
-      "raised": 19337.88,
-      "goal": 90000,
-      "recurring": false,
-      "supporters": 180,
-      "featured": true,
-      "pix": "6467928@vakinha.com.br"
-    },
-    {
-      "id": "cirurgia-da-zil-adriana-correa",
-      "title": "Cirurgia da Zil, manicure do condomínio",
-      "organizer": "Adriana",
-      "location": "Brasil",
-      "category": "saude",
-      "tags": [
-        "saude"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/cirurgia-da-zil-adriana-correa",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6498105/1795812873.9.jpg",
-      "description": "Zil, manicure querida do condomínio, descobriu câncer nas duas mamas e não tem previsão de cirurgia pelo SUS.",
-      "raised": 11115.0,
-      "goal": 20000,
-      "recurring": false,
-      "supporters": 52,
-      "featured": false,
-      "pix": "6498105@vakinha.com.br"
-    },
-    {
-      "id": "ajuda-para-a-cirurgia-na-perna-da-nega",
-      "title": "Cirurgia na perna da dona Nega",
-      "organizer": "Xuxu",
-      "location": "Tibagi/PR",
-      "category": "saude",
-      "tags": [
-        "saude"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/ajuda-para-a-cirurgia-na-perna-da-nega",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6502325/1795976523.617.jpg",
-      "description": "Uma queimadura grave virou uma ferida extensa com infecção. A filha arrecada para a cirurgia e os curativos da mãe.",
-      "raised": 1892.01,
-      "goal": 5000,
-      "recurring": false,
-      "supporters": 35,
-      "featured": false,
-      "pix": "6502325@vakinha.com.br"
-    },
-    {
-      "id": "ajuda-na-cirurgia-do-gabriel-tamili-maiara-goulart-da-silva-de-oliveira",
-      "title": "Válvula para o Gabriel",
-      "organizer": "Tamili e Anderson",
-      "location": "Curitiba/PR",
-      "category": "saude",
-      "tags": [
-        "saude"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/ajuda-na-cirurgia-do-gabriel-tamili-maiara-goulart-da-silva-de-oliveira",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6487084/1795471027.045.jpg",
-      "description": "Gabriel tem paralisia cerebral e hidrocefalia e precisa de uma válvula para drenar o líquido da cabeça.",
-      "raised": 10450.31,
-      "goal": 50000,
-      "recurring": false,
-      "supporters": 148,
-      "featured": false,
-      "pix": "6487084@vakinha.com.br"
-    },
-    {
-      "id": "cirurgia-do-professor-denio-de-carvalho",
-      "title": "Cirurgia urgente do professor Denio",
-      "organizer": "Lucelma Pereira",
-      "location": "Água Clara/MS",
-      "category": "saude",
-      "tags": [
-        "saude"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/cirurgia-do-professor-denio-de-carvalho",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6501515/1795957474.565.jpg",
-      "description": "Professor e preparador físico, Denio foi diagnosticado com hipertensão intracraniana e hidrocefalia e precisa de cirurgia urgente.",
-      "raised": 13517.3,
-      "goal": 80000,
-      "recurring": false,
-      "supporters": 141,
-      "featured": false,
-      "pix": "6501515@vakinha.com.br"
-    },
-    {
-      "id": "amazonia-project",
-      "title": "Amazônia Project: saúde para mulheres da Amazônia",
-      "organizer": "Ana Claudia Crotti Delmaschio",
-      "location": "Manaus/AM",
-      "category": "saude",
-      "tags": [
-        "saude"
-      ],
-      "platform": "Benfeitoria",
-      "url": "https://benfeitoria.com/projeto/amazonia-project-29g5",
-      "image": "https://usersfiles.nyc3.digitaloceanspaces.com/prod/projects_images/105557/zOMZGHVHkaCElHBMc373hB9ZtnsKo6FEaezy5DxK.png",
-      "description": "Mulheres ribeirinhas e indígenas da Amazônia têm pouco acesso a tratamento de saúde pélvica. O projeto leva atendimento, cirurgias e capacitação a Manaus.",
-      "raised": 4350.0,
-      "goal": 100000,
-      "recurring": false,
-      "supporters": 21,
-      "featured": false,
-      "pix": ""
-    },
-    {
-      "id": "ajude-maria-cecilia-a-realizar-o-sonho-de-representar-o-tenis-de-mesa",
-      "title": "Maria Cecília, 8 anos, no tênis de mesa",
-      "organizer": "Maisa Rosa",
-      "location": "Anápolis/GO",
-      "category": "sonhos",
-      "tags": [
-        "sonhos"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/ajude-maria-cecilia-a-realizar-o-sonho-de-representar-o-tenis-de-mesa",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6467938/1794874046.087.jpg",
-      "description": "Aos 8 anos, Maria Cecília foi selecionada para o treinamento nacional de talentos da Seleção Brasileira de Tênis de Mesa.",
-      "raised": 3200.0,
-      "goal": 4000,
-      "recurring": false,
-      "supporters": 40,
-      "featured": false,
-      "pix": "6467938@vakinha.com.br"
-    },
-    {
-      "id": "realizar-um-sonho-da-minha-bailarina",
-      "title": "Uma bailarina quer dançar na Disney",
-      "organizer": "Fernanda Oliveira",
-      "location": "Brasil",
-      "category": "sonhos",
-      "tags": [
-        "sonhos"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/realizar-um-sonho-da-minha-bailarina",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6495752/1795724467.51.jpg",
-      "description": "Depois de seis anos de balé, uma jovem bailarina foi convidada a se apresentar na Disney e a família busca ajuda para a viagem.",
-      "raised": 386.0,
-      "goal": 25000,
-      "recurring": false,
-      "supporters": 7,
-      "featured": false,
-      "pix": "6495752@vakinha.com.br"
-    },
-    {
-      "id": "me-ajude-a-montar-um-pc-novo-para-voltar-escrever-arranjos",
-      "title": "Um computador para o músico voltar a trabalhar",
-      "organizer": "HP",
-      "location": "Rio de Janeiro/RJ",
-      "category": "sonhos",
-      "tags": [
-        "sonhos"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/me-ajude-a-montar-um-pc-novo-para-voltar-escrever-arranjos",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6495574/231e137d-e3d8-45da-a91c-bf22b66bc78d.jpeg",
-      "description": "O computador onde ele escrevia arranjos parou de funcionar. A vaquinha monta um novo para ele voltar a trabalhar com música.",
-      "raised": 1375.0,
-      "goal": 3750,
-      "recurring": false,
-      "supporters": 24,
-      "featured": false,
-      "pix": "6495574@vakinha.com.br"
-    },
-    {
-      "id": "camera-nova-jefferson-aguiar",
-      "title": "Um sonho em foco: câmera para Jefferson",
-      "organizer": "José Jefferson Aguiar",
-      "location": "Fortaleza/CE",
-      "category": "sonhos",
-      "tags": [
-        "sonhos"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/camera-nova-jefferson-aguiar",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6488226/1795509958.695.jpg",
-      "description": "Fotógrafo de futebol, Jefferson precisa de uma câmera nova para continuar registrando as emoções nos estádios.",
-      "raised": 428.34,
-      "goal": 19700,
-      "recurring": false,
-      "supporters": 8,
-      "featured": false,
-      "pix": "6488226@vakinha.com.br"
-    },
-    {
-      "id": "ajude-me-a-continuar-realizando-meus-sonhos-na-ginastica-ritmica",
-      "title": "Bianca, 16 anos, e a ginástica rítmica",
-      "organizer": "Mara Ivonete de Carvalho",
-      "location": "Brasil",
-      "category": "sonhos",
-      "tags": [
-        "sonhos"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/ajude-me-a-continuar-realizando-meus-sonhos-na-ginastica-ritmica",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6498208/7ae76039-d7c7-4e4f-bb6d-81a7f3a7778c.jpeg",
-      "description": "Bianca faz ginástica rítmica desde os 5 anos e precisa de ajuda para treinos e viagens aos campeonatos de 2027.",
-      "raised": 350.0,
-      "goal": 5000,
-      "recurring": false,
-      "supporters": 7,
-      "featured": false,
-      "pix": "6498208@vakinha.com.br"
-    },
-    {
-      "id": "me-ajude-a-nao-desistir-do-meu-sonho-de-me-formar-amanda-maria-de-oliveira-nascimento",
-      "title": "Amanda não quer desistir de se formar",
-      "organizer": "Amanda Maria",
-      "location": "Brasil",
-      "category": "sonhos",
-      "tags": [
-        "sonhos"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/me-ajude-a-nao-desistir-do-meu-sonho-de-me-formar-amanda-maria-de-oliveira-nascimento",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6474020/1795046473.867.jpg",
-      "description": "Amanda tem R$ 5 mil em parcelas atrasadas da faculdade e precisa regularizar a situação para continuar estudando.",
-      "raised": 2182.0,
-      "goal": 5000,
-      "recurring": false,
-      "supporters": 14,
-      "featured": false,
-      "pix": "6474020@vakinha.com.br"
-    },
-    {
-      "id": "ajude-os-cachorros-do-tsf",
-      "title": "Cuidados para dois cachorros do Terras de São Francisco",
-      "organizer": "Terras de São Francisco",
-      "location": "Brasil",
-      "category": "quasela",
-      "tags": [
-        "quasela"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/ajude-os-cachorros-do-tsf",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6430660/9C8962D6-8C16-47CF-B6D9-43279AF4C7E5.jpg",
-      "description": "Moradores se uniram para pagar os primeiros cuidados de dois cachorros que precisam de uma vida mais saudável. Falta muito pouco.",
-      "raised": 1687.09,
-      "goal": 1690,
-      "recurring": false,
-      "supporters": 28,
-      "featured": false,
-      "pix": "6430660@vakinha.com.br"
-    },
-    {
-      "id": "descobri-um-cancer-no-ouvido-e-preciso-de-cirurgia",
-      "title": "Ana Clara, 19 anos, contra um câncer no ouvido",
-      "organizer": "Wilson Boppre Neto",
-      "location": "Laguna/SC",
-      "category": "quasela",
-      "tags": [
-        "quasela"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/descobri-um-cancer-no-ouvido-e-preciso-de-cirurgia",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6475985/1795116715.734.jpg",
-      "description": "Ana Clara, de 19 anos, espera há três meses por uma cirurgia urgente contra um câncer no ouvido que avança rápido.",
-      "raised": 15572.0,
-      "goal": 17000,
-      "recurring": false,
-      "supporters": 272,
-      "featured": false,
-      "pix": "6475985@vakinha.com.br"
-    },
-    {
-      "id": "ajude-o-projeto-cadeira-de-rodas-3d-edvandro-barragam-lima",
-      "title": "Projeto Cadeira de Rodas 3D",
-      "organizer": "Ed Lima",
-      "location": "Brasil",
-      "category": "quasela",
-      "tags": [
-        "quasela"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/ajude-o-projeto-cadeira-de-rodas-3d-edvandro-barragam-lima",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6379337/01E77179-B1DF-47B1-9EA5-576AE0639A60.jpg",
-      "description": "Um projeto social que produz cadeiras de rodas com impressão 3D está perto de bater a meta.",
-      "raised": 14183.01,
-      "goal": 15000,
-      "recurring": false,
-      "supporters": 100,
-      "featured": false,
-      "pix": "6379337@vakinha.com.br"
-    },
-    {
-      "id": "ajuda-para-compra-de-cadeira-de-rodas-motorizada-brendo-fonseca-mariano",
-      "title": "Cadeira motorizada para o Brendo",
-      "organizer": "Brendo",
-      "location": "Brasil",
-      "category": "quasela",
-      "tags": [
-        "quasela"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/ajuda-para-compra-de-cadeira-de-rodas-motorizada-brendo-fonseca-mariano",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6475499/1795105028.948.jpg",
-      "description": "Depois de um AVC e três meses em coma, Brendo faz reabilitação na Rede Sarah e precisa de uma cadeira motorizada.",
-      "raised": 2965.0,
-      "goal": 2987.51,
-      "recurring": false,
-      "supporters": 43,
-      "featured": false,
-      "pix": "6475499@vakinha.com.br"
-    },
-    {
-      "id": "gatinho-idoso-com-esporotricose",
-      "title": "Tratamento do gatinho Clóvis",
-      "organizer": "Daiane",
-      "location": "Esteio/RS",
-      "category": "quasela",
-      "tags": [
-        "quasela"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/gatinho-idoso-com-esporotricose",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6475575/1795105760.155.jpg",
-      "description": "Clóvis, gatinho comunitário e idoso, luta há um ano contra a esporotricose e precisa continuar o tratamento.",
-      "raised": 198.0,
-      "goal": 215,
-      "recurring": false,
-      "supporters": 3,
-      "featured": false,
-      "pix": "6475575@vakinha.com.br"
-    },
-    {
-      "id": "tratamento-medico-elenilda-ferraz-dos-santos",
-      "title": "Cirurgia de Parkinson para a Elenilda",
-      "organizer": "Elenilda",
-      "location": "Monte Aprazível/SP",
-      "category": "quasela",
-      "tags": [
-        "quasela"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/tratamento-medico-elenilda-ferraz-dos-santos",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6499821/1795890550.202.jpg",
-      "description": "Elenilda, 49 anos, convive com Parkinson há 7 anos e precisa de uma cirurgia DBS para controlar os sintomas.",
-      "raised": 9016.4,
-      "goal": 10000,
-      "recurring": false,
-      "supporters": 51,
-      "featured": false,
-      "pix": "6499821@vakinha.com.br"
-    },
-    {
-      "id": "uma-nova-cadeira-de-rodas-para-o-heitor",
-      "title": "Uma nova cadeira de rodas para o Heitor",
-      "organizer": "Heitor",
-      "location": "Brasil",
-      "category": "quasela",
-      "tags": [
-        "quasela"
-      ],
-      "platform": "Vakinha",
-      "url": "https://www.vakinha.com.br/vaquinha/uma-nova-cadeira-de-rodas-para-o-heitor",
-      "image": "https://static.vakinha.com.br/uploads/vakinha/image/6451884/1794347860.564.jpg",
-      "description": "Heitor tem 9 anos e leucomalácia periventricular. Ele precisa de uma cadeira de rodas nova e adaptada.",
-      "raised": 7985.0,
-      "goal": 8500,
-      "recurring": false,
-      "supporters": 50,
-      "featured": false,
-      "pix": "6451884@vakinha.com.br"
-    }
-  ]
+ "updated": "2026-12-08",
+ "causes": [
+  {
+   "id": "ajudem-a-reconstruir-o-abrigo-que-foi-devastado-pelo-temporal",
+   "title": "Reconstruir o abrigo Toca do Bicho",
+   "organizer": "ONG TOCA DO BICHO",
+   "location": "Itaboraí/RJ",
+   "category": "animais",
+   "tags": [
+    "animais"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajudem-a-reconstruir-o-abrigo-que-foi-devastado-pelo-temporal",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6453106/50cbcd91-4ddc-4acc-a896-1c21b2608458.png",
+   "description": "Há 28 anos o santuário resgata animais em Itambi. Uma tempestade destruiu boa parte da estrutura, e a vaquinha paga a reconstrução.",
+   "raised": 10811.0,
+   "goal": 100000,
+   "recurring": false,
+   "supporters": 163,
+   "featured": true,
+   "pix": "6453106@vakinha.com.br"
+  },
+  {
+   "id": "ajuda-para-a-cirurgia-do-pitoco-luiza-melo",
+   "title": "Pitoco precisa de cirurgia nas patinhas",
+   "organizer": "Luiza Melo",
+   "location": "",
+   "category": "animais",
+   "tags": [
+    "animais"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajuda-para-a-cirurgia-do-pitoco-luiza-melo",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6512183/1796301957.149.jpg",
+   "description": "Atropelado e abandonado, o cãozinho fraturou as duas patas da frente. A vaquinha paga internação e cirurgia para ele voltar a andar.",
+   "raised": 2553.0,
+   "goal": 8000,
+   "recurring": false,
+   "supporters": 51,
+   "featured": false,
+   "pix": "6512183@vakinha.com.br"
+  },
+  {
+   "id": "ajude-na-cirurgia-do-levi-ana-beatriz",
+   "title": "Cirurgia de emergência para o gato Levi",
+   "organizer": "Ana",
+   "location": "",
+   "category": "animais",
+   "tags": [
+    "animais"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajude-na-cirurgia-do-levi-ana-beatriz",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6516434/1796479103.645.jpg",
+   "description": "O Levi foi atropelado, quebrou a bacia e teve lesões internas. A vaquinha cobre a cirurgia de emergência e a recuperação.",
+   "raised": 2182.0,
+   "goal": 5500,
+   "recurring": false,
+   "supporters": 50,
+   "featured": false,
+   "pix": "6516434@vakinha.com.br"
+  },
+  {
+   "id": "exames-urgentes-para-cachorro-resgatado-em-unai",
+   "title": "Exames urgentes para um cão resgatado em Unaí",
+   "organizer": "Julia",
+   "location": "Unaí/MG",
+   "category": "animais",
+   "tags": [
+    "animais"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/exames-urgentes-para-cachorro-resgatado-em-unai",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6512679/1796315770.69.jpg",
+   "description": "Achado na rua, assustado e vomitando sangue, o cachorro precisa de exames e tratamento. A vaquinha paga o atendimento veterinário.",
+   "raised": 1010.0,
+   "goal": 1500,
+   "recurring": false,
+   "supporters": 24,
+   "featured": false,
+   "pix": "6512679@vakinha.com.br"
+  },
+  {
+   "id": "gato-atacado-por-cachorro",
+   "title": "Um gatinho desenganado que não desistiu",
+   "organizer": "Monique foglia",
+   "location": "",
+   "category": "animais",
+   "tags": [
+    "animais"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/gato-atacado-por-cachorro",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6356877/1790297327.71.jpg",
+   "description": "Resgatado com o rosto muito ferido, o gatinho foi desenganado, mas seguiu em tratamento. A vaquinha cobre os custos veterinários.",
+   "raised": 1518.0,
+   "goal": 3449,
+   "recurring": false,
+   "supporters": 18,
+   "featured": false,
+   "pix": "6356877@vakinha.com.br"
+  },
+  {
+   "id": "ajuda-para-cachorro-atropelado-lar-temporario-castracao",
+   "title": "Lar temporário e castração para um cão atropelado",
+   "organizer": "Matheus Gonçalves Jeveaux",
+   "location": "",
+   "category": "animais",
+   "tags": [
+    "animais"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajuda-para-cachorro-atropelado-lar-temporario-castracao",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6463706/1794753898.818.jpg",
+   "description": "O cachorro sobreviveu a um atropelamento. Agora precisa de castração e de um lar temporário até ser adotado.",
+   "raised": 710.0,
+   "goal": 1000,
+   "recurring": false,
+   "supporters": 11,
+   "featured": false,
+   "pix": "6463706@vakinha.com.br"
+  },
+  {
+   "id": "pedrinho-vencendo-o-cancer",
+   "title": "Pedrinho, 2 anos, contra um linfoma",
+   "organizer": "Eliana Mielczarski Ambos",
+   "location": "Mariana Pimentel/RS",
+   "category": "cancer",
+   "tags": [
+    "cancer"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/pedrinho-vencendo-o-cancer",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6507978/1796143025.27.jpg",
+   "description": "O Pedrinho enfrenta um linfoma raro e agressivo. A família pede ajuda com os custos do tratamento e da rotina longe de casa.",
+   "raised": 15501.01,
+   "goal": 30000,
+   "recurring": false,
+   "supporters": 209,
+   "featured": true,
+   "pix": "6507978@vakinha.com.br"
+  },
+  {
+   "id": "me-ajude-a-realizar-minha-cirurgia-bianca-souza",
+   "title": "Bianca, 21 anos, e a cirurgia contra o câncer",
+   "organizer": "Bianca Souza",
+   "location": "Joaçaba/SC",
+   "category": "cancer",
+   "tags": [
+    "cancer"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/me-ajude-a-realizar-minha-cirurgia-bianca-souza",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6475514/1795105343.184.jpg",
+   "description": "Diagnosticada com um tumor maligno na boca, a Bianca precisa de uma cirurgia. A vaquinha ajuda a pagar o procedimento.",
+   "raised": 48158.79,
+   "goal": 90000,
+   "recurring": false,
+   "supporters": 614,
+   "featured": false,
+   "pix": "6475514@vakinha.com.br"
+  },
+  {
+   "id": "tratamento-de-cancer-e-cuidados-de-nathalia-przibilwiez",
+   "title": "Nathália em tratamento longe de casa",
+   "organizer": "Nathália",
+   "location": "Barretos/SP",
+   "category": "cancer",
+   "tags": [
+    "cancer"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/tratamento-de-cancer-e-cuidados-de-nathalia-przibilwiez",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6509057/1796169701.029.jpg",
+   "description": "Mãe de três pequenos, a Nathália trata um câncer fora da sua cidade. A vaquinha ajuda com os gastos do dia a dia.",
+   "raised": 10510.0,
+   "goal": 15000,
+   "recurring": false,
+   "supporters": 124,
+   "featured": false,
+   "pix": "6509057@vakinha.com.br"
+  },
+  {
+   "id": "tratamento-de-cancer-eveline-sousa-araujo",
+   "title": "Juntos pela Eveline",
+   "organizer": "Eveline Sousa Araújo",
+   "location": "Campina Grande/PB",
+   "category": "cancer",
+   "tags": [
+    "cancer"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/tratamento-de-cancer-eveline-sousa-araujo",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6489310/1795570285.959.jpg",
+   "description": "A Eveline já está em tratamento contra o câncer e os custos extras pesam. Amigas criaram a vaquinha, com autorização dela.",
+   "raised": 8908.85,
+   "goal": 10000,
+   "recurring": false,
+   "supporters": 63,
+   "featured": false,
+   "pix": "6489310@vakinha.com.br"
+  },
+  {
+   "id": "apoie-a-familia-da-isabela-durante-o-tratamento-contra-o-cancer",
+   "title": "Isabela, 1 ano, contra um tumor no cérebro",
+   "organizer": "Hulli Lima Luna",
+   "location": "Campo Grande/MS",
+   "category": "cancer",
+   "tags": [
+    "cancer"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/apoie-a-familia-da-isabela-durante-o-tratamento-contra-o-cancer",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6502786/1795983509.308.jpg",
+   "description": "A Isabela trata um carcinoma do plexo coroide. A vaquinha apoia a família durante o tratamento.",
+   "raised": 11130.0,
+   "goal": 30000,
+   "recurring": false,
+   "supporters": 103,
+   "featured": false,
+   "pix": "6502786@vakinha.com.br"
+  },
+  {
+   "id": "ajude-a-priscila-na-luta-contra-o-cancer-priscila-santos-oliveira",
+   "title": "Priscila, mãe solo, contra o câncer de mama",
+   "organizer": "Priscila Santos Oliveira",
+   "location": "",
+   "category": "cancer",
+   "tags": [
+    "cancer"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajude-a-priscila-na-luta-contra-o-cancer-priscila-santos-oliveira",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6495694/1795727667.308.jpg",
+   "description": "Aos 42 anos, a Priscila sustenta a casa e enfrenta o câncer de mama. A vaquinha ajuda a manter o tratamento e a família.",
+   "raised": 2695.0,
+   "goal": 10000,
+   "recurring": false,
+   "supporters": 46,
+   "featured": false,
+   "pix": "6495694@vakinha.com.br"
+  },
+  {
+   "id": "ajuda-para-princesinha-soso-comprar-bipap",
+   "title": "Um BIPAP para a pequena Soso",
+   "organizer": "Brenda Sampaio Rodrigues",
+   "location": "Mauá/SP",
+   "category": "criancas",
+   "tags": [
+    "criancas"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajuda-para-princesinha-soso-comprar-bipap",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6439722/1795783834.098.jpg",
+   "description": "A Soso precisa de um BIPAP específico para respirar bem. Sem o aparelho, ela voltou a ser internada.",
+   "raised": 15067.07,
+   "goal": 20000,
+   "recurring": false,
+   "supporters": 192,
+   "featured": true,
+   "pix": "6439722@vakinha.com.br"
+  },
+  {
+   "id": "cirurgia-da-bebe-betina",
+   "title": "A cirurgia da bebê Betina",
+   "organizer": "Maristela Trabulsi Mariano",
+   "location": "Guaratinguetá/SP",
+   "category": "criancas",
+   "tags": [
+    "criancas"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/cirurgia-da-bebe-betina",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6515181/1796410871.144.jpg",
+   "description": "A Betina nasceu sem o rim esquerdo e sofre com infecções frequentes. A vaquinha paga a cirurgia de que ela precisa.",
+   "raised": 10385.0,
+   "goal": 40000,
+   "recurring": false,
+   "supporters": 84,
+   "featured": false,
+   "pix": "6515181@vakinha.com.br"
+  },
+  {
+   "id": "natal-solidario-das-criancas-do-tio-joao-araras-sp",
+   "title": "O Natal das crianças do Tio João",
+   "organizer": "João Pedro Corochel",
+   "location": "Araras/SP",
+   "category": "criancas",
+   "tags": [
+    "criancas"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/natal-solidario-das-criancas-do-tio-joao-araras-sp",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6511782/1796270325.313.jpg",
+   "description": "O Tio João usa a vaquinha para dar presentes e um Natal melhor às crianças carentes de Araras.",
+   "raised": 20629.06,
+   "goal": 25000,
+   "recurring": false,
+   "supporters": 408,
+   "featured": false,
+   "pix": "6511782@vakinha.com.br"
+  },
+  {
+   "id": "natal-ferias-e-kit-2027-para-as-criancas-do-vidigal",
+   "title": "Natal e kit atleta para as crianças do Vidigal",
+   "organizer": "Leandro Mattos",
+   "location": "Rio de Janeiro/RJ",
+   "category": "criancas",
+   "tags": [
+    "criancas"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/natal-ferias-e-kit-2027-para-as-criancas-do-vidigal",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6496161/1795896806.162.jpg",
+   "description": "Cerca de 30 crianças do Vidigal treinam futebol com educação. A vaquinha paga Natal, férias e o kit de 2027.",
+   "raised": 4726.5,
+   "goal": 10500,
+   "recurring": false,
+   "supporters": 43,
+   "featured": false,
+   "pix": "6496161@vakinha.com.br"
+  },
+  {
+   "id": "contribua-para-o-natal-das-criancas-da-sao-martinho",
+   "title": "Natal das crianças da São Martinho",
+   "organizer": "Monique Torres Ferreira",
+   "location": "Rio de Janeiro/RJ",
+   "category": "criancas",
+   "tags": [
+    "criancas"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/contribua-para-o-natal-das-criancas-da-sao-martinho",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6431986/1793717180.215.jpg",
+   "description": "A campanha junta doações para o Natal das crianças e adolescentes atendidos pela Associação Beneficente São Martinho.",
+   "raised": 6000.0,
+   "goal": 12000,
+   "recurring": false,
+   "supporters": 46,
+   "featured": false,
+   "pix": "6431986@vakinha.com.br"
+  },
+  {
+   "id": "um-natal-de-verdade-presentes-para-criancas-carentes",
+   "title": "Um Natal de verdade para 86 crianças",
+   "organizer": "LUIZA GABRIELA ROSA",
+   "location": "",
+   "category": "criancas",
+   "tags": [
+    "criancas"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/um-natal-de-verdade-presentes-para-criancas-carentes",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6462290/1794688437.783.jpg",
+   "description": "O projeto, com a Associação Nutre, vai dar presentes de Natal a 86 crianças em situação de vulnerabilidade.",
+   "raised": 1800.0,
+   "goal": 3000,
+   "recurring": false,
+   "supporters": 27,
+   "featured": false,
+   "pix": "6462290@vakinha.com.br"
+  },
+  {
+   "id": "arrecadacao-para-familias-afetadas-pela-enchente-em-ampere",
+   "title": "Ampére precisa recomeçar após a enchente",
+   "organizer": "Associação Comercial e Empresarial de Ampére",
+   "location": "Ampére/PR",
+   "category": "emergencias",
+   "tags": [
+    "emergencias"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/arrecadacao-para-familias-afetadas-pela-enchente-em-ampere",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6490622/1795561407.558.jpg",
+   "description": "A enchente de 24/11 atingiu várias famílias de Ampére. A vaquinha ajuda na reconstrução da cidade.",
+   "raised": 36896.67,
+   "goal": 100000,
+   "recurring": false,
+   "supporters": 327,
+   "featured": true,
+   "pix": "6490622@vakinha.com.br"
+  },
+  {
+   "id": "ajudar-vitimas-da-enchente-de-vere-pr-a-desconstruir-a-vida",
+   "title": "A família Bocasanta depois da enchente",
+   "organizer": "Emma Zilli",
+   "location": "Verê/PR",
+   "category": "emergencias",
+   "tags": [
+    "emergencias"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajudar-vitimas-da-enchente-de-vere-pr-a-desconstruir-a-vida",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6490595/1795563720.1.jpg",
+   "description": "A enchente de 24/11 levou quase tudo da família. A vaquinha ajuda a reconstruir a casa e repor o básico.",
+   "raised": 7840.33,
+   "goal": 25000,
+   "recurring": false,
+   "supporters": 76,
+   "featured": false,
+   "pix": "6490595@vakinha.com.br"
+  },
+  {
+   "id": "ajuda-apos-enchente-coronel-vivida-casa-do-guinter",
+   "title": "A casa do Guinter e do Gregory após a enchente",
+   "organizer": "GUINTER JOSÉ DALLA CORTE",
+   "location": "Coronel Vivida/PR",
+   "category": "emergencias",
+   "tags": [
+    "emergencias"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajuda-apos-enchente-coronel-vivida-casa-do-guinter",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6493864/1795654330.705.jpg",
+   "description": "A água invadiu as casas do pai e do filho e levou móveis, camas e eletrodomésticos. A vaquinha ajuda a recomeçar.",
+   "raised": 11931.01,
+   "goal": 50000,
+   "recurring": false,
+   "supporters": 62,
+   "featured": false,
+   "pix": "6493864@vakinha.com.br"
+  },
+  {
+   "id": "ajuda-enchente-piracicaba-para-um-amigo",
+   "title": "Enchente em Piracicaba: ajuda para um amigo",
+   "organizer": "Enrico Parisi Brazaca",
+   "location": "Piracicaba/SP",
+   "category": "emergencias",
+   "tags": [
+    "emergencias"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajuda-enchente-piracicaba-para-um-amigo",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6522989/1796734371.791.jpg",
+   "description": "A enchente de 08/12 no Piracicamirim tomou a casa toda. Amigos fizeram a vaquinha para ele e a família recomeçarem.",
+   "raised": 8638.0,
+   "goal": 10000,
+   "recurring": false,
+   "supporters": 26,
+   "featured": false,
+   "pix": "6522989@vakinha.com.br"
+  },
+  {
+   "id": "casa-de-familia-casal-2-filhos-e-cachorro-que-pegou-fogo",
+   "title": "Uma família perdeu a casa num incêndio",
+   "organizer": "Luiz Eduardo Freitas",
+   "location": "",
+   "category": "emergencias",
+   "tags": [
+    "emergencias"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/casa-de-familia-casal-2-filhos-e-cachorro-que-pegou-fogo",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6508117/1796146363.1.jpg",
+   "description": "Um curto-circuito incendiou a casa alugada do casal, dos dois filhos e do cachorro. A vaquinha ajuda a repor o que se perdeu.",
+   "raised": 7671.0,
+   "goal": 10000,
+   "recurring": false,
+   "supporters": 56,
+   "featured": false,
+   "pix": "6508117@vakinha.com.br"
+  },
+  {
+   "id": "ajudem-a-vera-e-o-jango-a-reconstruirem-a-casa-apos-a-enchente",
+   "title": "Vera e Jango reconstruindo a casa",
+   "organizer": "Fabio Ricardo Czaia",
+   "location": "Curitiba/PR",
+   "category": "emergencias",
+   "tags": [
+    "emergencias"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajudem-a-vera-e-o-jango-a-reconstruirem-a-casa-apos-a-enchente",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6507138/369558fb-30ee-48c0-9867-c99e7f210d64.jpeg",
+   "description": "O rio destruiu parte da casa do casal na enchente e a Defesa Civil condenou o resto. A vaquinha ajuda a reconstruir.",
+   "raised": 5815.01,
+   "goal": 60000,
+   "recurring": false,
+   "supporters": 54,
+   "featured": false,
+   "pix": "6507138@vakinha.com.br"
+  },
+  {
+   "id": "ajude-nos-a-reconstruir-nosso-lar-leda-thamires",
+   "title": "Recomeçar depois de um incêndio em casa",
+   "organizer": "Leda Thamires",
+   "location": "Rio de Janeiro/RJ",
+   "category": "moradia",
+   "tags": [
+    "moradia"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajude-nos-a-reconstruir-nosso-lar-leda-thamires",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6511129/1796249811.223.jpg",
+   "description": "Um defeito na lava e seca causou um incêndio e a família perdeu quase tudo. A vaquinha ajuda na reforma e na mudança.",
+   "raised": 13413.0,
+   "goal": 30000,
+   "recurring": false,
+   "supporters": 129,
+   "featured": true,
+   "pix": "6511129@vakinha.com.br"
+  },
+  {
+   "id": "ajuda-para-reformar-casa-de-aposentada-apos-temporal",
+   "title": "A casa de uma aposentada após o temporal",
+   "organizer": "Rhyan de Meira Martins Lima",
+   "location": "Rio de Janeiro/RJ",
+   "category": "moradia",
+   "tags": [
+    "moradia"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajuda-para-reformar-casa-de-aposentada-apos-temporal",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6443114/1794085544.547.jpg",
+   "description": "As chuvas de 07/11 destruíram parte da casa. A vaquinha paga a reforma para a família voltar a morar com segurança.",
+   "raised": 1580.0,
+   "goal": 2000,
+   "recurring": false,
+   "supporters": 28,
+   "featured": false,
+   "pix": "6443114@vakinha.com.br"
+  },
+  {
+   "id": "ajuda-para-reformar-casa-pos-ciclone",
+   "title": "Telhado e cozinha depois do ciclone",
+   "organizer": "Celita Cardeal dos Santos",
+   "location": "RS",
+   "category": "moradia",
+   "tags": [
+    "moradia"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajuda-para-reformar-casa-pos-ciclone",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6436921/1793886638.855.jpg",
+   "description": "Um ciclone destelhou parte da casa dos pais da Celita e estragou a cozinha. A vaquinha paga o conserto.",
+   "raised": 3517.01,
+   "goal": 6000,
+   "recurring": false,
+   "supporters": 41,
+   "featured": false,
+   "pix": "6436921@vakinha.com.br"
+  },
+  {
+   "id": "reforma-da-casa-do-tio-carlos",
+   "title": "A casa do tio Carlos, inspetor da Etec",
+   "organizer": "Carlos de lara",
+   "location": "",
+   "category": "moradia",
+   "tags": [
+    "moradia"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/reforma-da-casa-do-tio-carlos",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6495782/1795724833.55.jpg",
+   "description": "A casa do inspetor pegou fogo enquanto ele trabalhava. Os alunos criaram a vaquinha para ajudar na reforma.",
+   "raised": 3085.55,
+   "goal": 20000,
+   "recurring": false,
+   "supporters": 55,
+   "featured": false,
+   "pix": "6495782@vakinha.com.br"
+  },
+  {
+   "id": "reforma-nossa-casa-carolina-willrich",
+   "title": "Uma casa destelhada pelo temporal",
+   "organizer": "Carolina Willrich",
+   "location": "São Leopoldo/RS",
+   "category": "moradia",
+   "tags": [
+    "moradia"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/reforma-nossa-casa-carolina-willrich",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6366349/1793489652.574.jpg",
+   "description": "O temporal de setembro arrancou telhas, madeiras e tijolos da casa. A vaquinha paga a reforma.",
+   "raised": 6175.0,
+   "goal": 20000,
+   "recurring": false,
+   "supporters": 59,
+   "featured": false,
+   "pix": "6366349@vakinha.com.br"
+  },
+  {
+   "id": "ajude-a-reformar-a-minha-casa-vanessa-de-almeida-damin",
+   "title": "A casa da dona Lúcia após o temporal",
+   "organizer": "César De Almeida",
+   "location": "Chapecó/SC",
+   "category": "moradia",
+   "tags": [
+    "moradia"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajude-a-reformar-a-minha-casa-vanessa-de-almeida-damin",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6436882/1793885562.398.jpg",
+   "description": "O temporal danificou a casa da Lúcia no bairro Acesso Aeroporto. A família pede ajuda para os reparos.",
+   "raised": 2285.0,
+   "goal": 20000,
+   "recurring": false,
+   "supporters": 29,
+   "featured": false,
+   "pix": "6436882@vakinha.com.br"
+  },
+  {
+   "id": "me-ajude-a-terminar-a-faculdade-mudanca-para-fortaleza",
+   "title": "Fernando e o internato de Medicina",
+   "organizer": "Fernando Muniz",
+   "location": "Fortaleza/CE",
+   "category": "educacao",
+   "tags": [
+    "educacao"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/me-ajude-a-terminar-a-faculdade-mudanca-para-fortaleza",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6393944/1792111627.743.jpg",
+   "description": "Estudante de Medicina da UECE, o Fernando precisa se mudar para Fortaleza para os dois anos de internato.",
+   "raised": 3558.84,
+   "goal": 10000,
+   "recurring": false,
+   "supporters": 50,
+   "featured": true,
+   "pix": "6393944@vakinha.com.br"
+  },
+  {
+   "id": "english-is-cool-ingles-para-criancas-yasmin-flores-2",
+   "title": "Inglês para as crianças da Serra do Cipó",
+   "organizer": "yasmin",
+   "location": "Santana do Riacho/MG",
+   "category": "educacao",
+   "tags": [
+    "educacao"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/english-is-cool-ingles-para-criancas-yasmin-flores-2",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6508724/790c6df7-9a7a-49ea-b7f9-690e33df0d34.jpeg",
+   "description": "Há 4 anos a Yasmin leva aulas de inglês acessíveis às crianças da Serra do Cipó. A vaquinha mantém o projeto.",
+   "raised": 1800.0,
+   "goal": 3500,
+   "recurring": false,
+   "supporters": 14,
+   "featured": false,
+   "pix": "6508724@vakinha.com.br"
+  },
+  {
+   "id": "ajude-me-terminar-a-faculdade",
+   "title": "Gabrielle no último semestre de Direito",
+   "organizer": "Tieni",
+   "location": "Guarulhos/SP",
+   "category": "educacao",
+   "tags": [
+    "educacao"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajude-me-terminar-a-faculdade",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6439484/1794068051.519.jpg",
+   "description": "Mãe de dois, a Gabrielle está no último semestre de Direito e atrasou as mensalidades. A vaquinha ajuda a concluir.",
+   "raised": 1555.73,
+   "goal": 10000,
+   "recurring": false,
+   "supporters": 22,
+   "featured": false,
+   "pix": "6439484@vakinha.com.br"
+  },
+  {
+   "id": "ajuda-para-terminar-faculdade-da-josy",
+   "title": "Josy quer terminar a faculdade",
+   "organizer": "Lucas.sd",
+   "location": "",
+   "category": "educacao",
+   "tags": [
+    "educacao"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajuda-para-terminar-faculdade-da-josy",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6405948/1792670264.931.jpg",
+   "description": "A Josy está no último semestre, enfrenta uma doença rara e tem mensalidades atrasadas. A vaquinha ajuda a se formar.",
+   "raised": 1235.0,
+   "goal": 5000,
+   "recurring": false,
+   "supporters": 18,
+   "featured": false,
+   "pix": "6405948@vakinha.com.br"
+  },
+  {
+   "id": "ajuda-para-pagar-minha-faculdade-ana-luisa-gomes-de-mattos",
+   "title": "Ana Luísa a dois anos de ser médica",
+   "organizer": "Ana Luisa Gomes De Mattos",
+   "location": "Ribeirão Preto/SP",
+   "category": "educacao",
+   "tags": [
+    "educacao"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajuda-para-pagar-minha-faculdade-ana-luisa-gomes-de-mattos",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6252258/1785901073.821.jpg",
+   "description": "No 9º semestre de Medicina, a Ana Luísa perdeu os pais cedo. A vaquinha ajuda a pagar o curso até a formatura.",
+   "raised": 22111.68,
+   "goal": 150000,
+   "recurring": false,
+   "supporters": 163,
+   "featured": false,
+   "pix": "6252258@vakinha.com.br"
+  },
+  {
+   "id": "ajuda-para-pagar-minha-faculdade-se-nao-vou-ter-q-trancar",
+   "title": "Rayner não quer trancar a faculdade",
+   "organizer": "Rayner",
+   "location": "Maricá/RJ",
+   "category": "educacao",
+   "tags": [
+    "educacao"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajuda-para-pagar-minha-faculdade-se-nao-vou-ter-q-trancar",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6485303/1795711302.654.jpg",
+   "description": "O Rayner estuda e trabalha o dia todo, mas o salário não cobre aluguel e mensalidade. A vaquinha evita o trancamento.",
+   "raised": 900.0,
+   "goal": 3000,
+   "recurring": false,
+   "supporters": 10,
+   "featured": false,
+   "pix": "6485303@vakinha.com.br"
+  },
+  {
+   "id": "reforma-da-paideia-associacao-cultural",
+   "title": "Reforma da Paideia Associação Cultural",
+   "organizer": "Paideia Associação Cultural",
+   "location": "São Paulo/SP",
+   "category": "arte",
+   "tags": [
+    "arte"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/reforma-da-paideia-associacao-cultural",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6264224/1786483702.531.jpg",
+   "description": "A Paideia promove há 20 anos um festival de teatro para a infância e a juventude. A vaquinha paga reforma e manutenção.",
+   "raised": 9336.0,
+   "goal": 20000,
+   "recurring": false,
+   "supporters": 50,
+   "featured": true,
+   "pix": "6264224@vakinha.com.br"
+  },
+  {
+   "id": "juntos-por-leticia-e-rebeca-a-musica-nao-pode-parar",
+   "title": "A música da Letícia e da Rebeca não pode parar",
+   "organizer": "CLAUDIA RODRIGUES",
+   "location": "Brasília/DF",
+   "category": "arte",
+   "tags": [
+    "arte"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/juntos-por-leticia-e-rebeca-a-musica-nao-pode-parar",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6469397/1794926127.727.jpg",
+   "description": "Os instrumentos das duas musicistas foram furtados de um carro. A vaquinha ajuda a repor o material de trabalho.",
+   "raised": 1185.03,
+   "goal": 3000,
+   "recurring": false,
+   "supporters": 17,
+   "featured": false,
+   "pix": "6469397@vakinha.com.br"
+  },
+  {
+   "id": "ajude-os-estudantes-de-musica",
+   "title": "Estudantes da UFRN num festival internacional",
+   "organizer": "Lucas de Lima Vieira",
+   "location": "Natal/RN",
+   "category": "arte",
+   "tags": [
+    "arte"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajude-os-estudantes-de-musica",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6482981/1795365628.6.jpg",
+   "description": "Cinco alunos da Escola de Música da UFRN foram selecionados para o festival Fiato ao Brasil. A vaquinha paga a viagem.",
+   "raised": 876.0,
+   "goal": 5000,
+   "recurring": false,
+   "supporters": 12,
+   "featured": false,
+   "pix": "6482981@vakinha.com.br"
+  },
+  {
+   "id": "um-gol-de-solidariedade",
+   "title": "Um gol pela educação musical da Prover",
+   "organizer": "Associação Prover",
+   "location": "Rio de Janeiro/RJ",
+   "category": "arte",
+   "tags": [
+    "arte"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/um-gol-de-solidariedade",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6490043/1795550664.431.jpg",
+   "description": "Cada doação ajuda crianças e jovens a seguirem estudando música na Associação Prover, e vale um número da sorte.",
+   "raised": 980.0,
+   "goal": 10000,
+   "recurring": false,
+   "supporters": 10,
+   "featured": false,
+   "pix": "prover@vakinha.com.br"
+  },
+  {
+   "id": "sumo-teatro-no-niteroi-em-cena",
+   "title": "SUMO Teatro no Niterói em Cena",
+   "organizer": "Maria Eduarda Lucena Gomes",
+   "location": "Recife/PE",
+   "category": "arte",
+   "tags": [
+    "arte"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/sumo-teatro-no-niteroi-em-cena",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6258865/1786224381.681.jpg",
+   "description": "A cena curta A Garçonete, do grupo recifense, foi selecionada para o festival. A vaquinha paga a ida ao Rio.",
+   "raised": 835.0,
+   "goal": 2000,
+   "recurring": false,
+   "supporters": 19,
+   "featured": false,
+   "pix": "6258865@vakinha.com.br"
+  },
+  {
+   "id": "sem-equipamento-nao-consigo-trabalhar-com-musica",
+   "title": "Um equipamento de som para o JohnyHook",
+   "organizer": "Johnatan Raiony da Silva",
+   "location": "São Paulo/SP",
+   "category": "arte",
+   "tags": [
+    "arte"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/sem-equipamento-nao-consigo-trabalhar-com-musica",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6516672/1796487002.162.jpg",
+   "description": "Cantor de eventos, o JohnyHook precisa de caixa e microfone próprios para trabalhar. A música é sua única renda.",
+   "raised": 460.0,
+   "goal": 1300,
+   "recurring": false,
+   "supporters": 6,
+   "featured": false,
+   "pix": "6516672@vakinha.com.br"
+  },
+  {
+   "id": "ajude-um-atleta-de-jiu-jitsu-lutar-campeonato-europeu-em-portugal",
+   "title": "Gabriel, 15 anos, no Europeu de jiu-jitsu",
+   "organizer": "Gabriel Ribeiro de Alcântara lima",
+   "location": "",
+   "category": "esporte",
+   "tags": [
+    "esporte"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajude-um-atleta-de-jiu-jitsu-lutar-campeonato-europeu-em-portugal",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6445306/1794163025.105.jpg",
+   "description": "O Gabriel Ribeiro vai representar o Brasil no Campeonato Europeu em Portugal. A vaquinha paga viagem e inscrição.",
+   "raised": 12115.53,
+   "goal": 20000,
+   "recurring": false,
+   "supporters": 102,
+   "featured": true,
+   "pix": "6445306@vakinha.com.br"
+  },
+  {
+   "id": "leve-uma-atleta-paranaense-para-o-campeonato-brasileiro-de-natacao",
+   "title": "Giovanna no Brasileiro de natação",
+   "organizer": "LIZIANE LEMOS MATTIELLO",
+   "location": "PR",
+   "category": "esporte",
+   "tags": [
+    "esporte"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/leve-uma-atleta-paranaense-para-o-campeonato-brasileiro-de-natacao",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6363445/1790978694.247.jpg",
+   "description": "Depois de 5 anos tentando, a nadadora de 17 anos conseguiu o índice para o Campeonato Brasileiro e precisa ir.",
+   "raised": 3234.01,
+   "goal": 7000,
+   "recurring": false,
+   "supporters": 33,
+   "featured": false,
+   "pix": "6363445@vakinha.com.br"
+  },
+  {
+   "id": "ajude-o-atleta-alberto-oliveira-na-sua-primeira-viagem-internacional-para-mundial-de-canoagem-maratona-na-argentina",
+   "title": "Alberto no Mundial de canoagem",
+   "organizer": "Vencedor",
+   "location": "",
+   "category": "esporte",
+   "tags": [
+    "esporte"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajude-o-atleta-alberto-oliveira-na-sua-primeira-viagem-internacional-para-mundial-de-canoagem-maratona-na-argentina",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6336888/39dfe8f2-ff99-42e2-b983-0d389c0704e5.png",
+   "description": "O Alberto conquistou vaga no Mundial de canoagem maratona, sua primeira viagem internacional.",
+   "raised": 3200.0,
+   "goal": 7000,
+   "recurring": false,
+   "supporters": 29,
+   "featured": false,
+   "pix": "6336888@vakinha.com.br"
+  },
+  {
+   "id": "campeonato-europeu-2026-camile-busica-chaim-butiere",
+   "title": "Camile, 15 anos, no Europeu de jiu-jitsu",
+   "organizer": "Camile",
+   "location": "",
+   "category": "esporte",
+   "tags": [
+    "esporte"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/campeonato-europeu-2026-camile-busica-chaim-butiere",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6505268/1796059851.159.jpg",
+   "description": "A Camile quer competir no Campeonato Europeu de Jiu-Jitsu em Lisboa, em janeiro de 2027.",
+   "raised": 1755.0,
+   "goal": 7000,
+   "recurring": false,
+   "supporters": 12,
+   "featured": false,
+   "pix": "6505268@vakinha.com.br"
+  },
+  {
+   "id": "apoie-nossos-atletas-na-busca-por-uma-vaga-na-selecao-brasileira",
+   "title": "Cinco atletas no Grand Slam de Taekwondo",
+   "organizer": "Luana Rodrigues",
+   "location": "",
+   "category": "esporte",
+   "tags": [
+    "esporte"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/apoie-nossos-atletas-na-busca-por-uma-vaga-na-selecao-brasileira",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6452529/1794360055.385.jpg",
+   "description": "A equipe busca vaga na Seleção Brasileira e precisa de passagens e hospedagem para a competição no RN.",
+   "raised": 1495.0,
+   "goal": 10000,
+   "recurring": false,
+   "supporters": 13,
+   "featured": false,
+   "pix": "6452529@vakinha.com.br"
+  },
+  {
+   "id": "vakinha-do-atleta-ariel",
+   "title": "Ariel, 15 anos, no Strike Experience",
+   "organizer": "Ariel de Andrade das Chagas",
+   "location": "Florianópolis/SC",
+   "category": "esporte",
+   "tags": [
+    "esporte"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/vakinha-do-atleta-ariel",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6324046/1788892456.562.jpg",
+   "description": "Morador da Tapera, o Ariel ganhou a chance de participar de uma avaliação importante no futebol.",
+   "raised": 934.0,
+   "goal": 3000,
+   "recurring": false,
+   "supporters": 24,
+   "featured": false,
+   "pix": "6324046@vakinha.com.br"
+  },
+  {
+   "id": "casal-de-idosos-podem-ficar-cegos",
+   "title": "Catarata: seu Manelito e dona Maria Antônia",
+   "organizer": "Lucas.sd",
+   "location": "Breves/PA",
+   "category": "idosos",
+   "tags": [
+    "idosos"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/casal-de-idosos-podem-ficar-cegos",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6261186/1786363582.793.jpg",
+   "description": "O casal está perdendo a visão e não pode pagar exames e cirurgia de catarata. A vaquinha cobre os dois.",
+   "raised": 3380.0,
+   "goal": 5000,
+   "recurring": false,
+   "supporters": 49,
+   "featured": false,
+   "pix": "6261186@vakinha.com.br"
+  },
+  {
+   "id": "um-novo-sorriso-para-nossos-idosos",
+   "title": "Um novo sorriso para os idosos do Lar Abrigo",
+   "organizer": "Lar Abrigo Amor a jesus - Laje",
+   "location": "Nova Friburgo/RJ",
+   "category": "idosos",
+   "tags": [
+    "idosos"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/um-novo-sorriso-para-nossos-idosos",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6230347/1790168346.025.jpg",
+   "description": "O lar acolhe idosos há 97 anos. A campanha leva tratamento dentário e próteses a quem mora lá.",
+   "raised": 12777.0,
+   "goal": 20000,
+   "recurring": false,
+   "supporters": 38,
+   "featured": true,
+   "pix": "6230347@vakinha.com.br"
+  },
+  {
+   "id": "ajudar-casal-de-idosos-que-a-casa-pegou-fogo",
+   "title": "Casal de idosos perdeu a casa num incêndio",
+   "organizer": "Joseane",
+   "location": "Lages/SC",
+   "category": "idosos",
+   "tags": [
+    "idosos"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajudar-casal-de-idosos-que-a-casa-pegou-fogo",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6370285/1790978752.863.jpg",
+   "description": "Aos 61 e 80 anos, o casal viu o fogo consumir a casa no bairro Santa Helena. A vaquinha ajuda a recomeçar.",
+   "raised": 4449.0,
+   "goal": 20000,
+   "recurring": false,
+   "supporters": 22,
+   "featured": false,
+   "pix": "6370285@vakinha.com.br"
+  },
+  {
+   "id": "ajudem-a-reconstruir-o-lar-da-dona-maria",
+   "title": "Três irmãos idosos perderam o lar",
+   "organizer": "Weylla Cristina Silva",
+   "location": "Várzea Grande/MT",
+   "category": "idosos",
+   "tags": [
+    "idosos"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajudem-a-reconstruir-o-lar-da-dona-maria",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6389326/1795041475.77.jpg",
+   "description": "O fogo destruiu a casa de três irmãos idosos, uma delas com Alzheimer. A vaquinha ajuda na reconstrução.",
+   "raised": 3275.0,
+   "goal": 30000,
+   "recurring": false,
+   "supporters": 37,
+   "featured": false,
+   "pix": "6389326@vakinha.com.br"
+  },
+  {
+   "id": "ajudar-o-casal-de-idosos-a-construir-a-cozinha-deles",
+   "title": "Uma cozinha nova para seu Rogério e dona Catharina",
+   "organizer": "Simone Pangratz Rudolf",
+   "location": "Canoinhas/SC",
+   "category": "idosos",
+   "tags": [
+    "idosos"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajudar-o-casal-de-idosos-a-construir-a-cozinha-deles",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6343541/1789683606.172.jpg",
+   "description": "A cozinha do casal está muito estragada e sem condições de uso. A vaquinha paga a construção de uma nova.",
+   "raised": 1665.0,
+   "goal": 15000,
+   "recurring": false,
+   "supporters": 31,
+   "featured": false,
+   "pix": "6343541@vakinha.com.br"
+  },
+  {
+   "id": "ajuda-solidaria-a-uma-idoso",
+   "title": "Dona Cida e o tratamento da queimadura",
+   "organizer": "Renata Mattos",
+   "location": "",
+   "category": "idosos",
+   "tags": [
+    "idosos"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajuda-solidaria-a-uma-idoso",
+   "image": "https://static.vakinha.com.br/static/v4/vaquinha_default.png",
+   "description": "Aos 72 anos, a Cida se queimou com água quente e segue em tratamento. A vaquinha ajuda com os custos.",
+   "raised": 1105.0,
+   "goal": 5000,
+   "recurring": false,
+   "supporters": 12,
+   "featured": false,
+   "pix": "6507315@vakinha.com.br"
+  },
+  {
+   "id": "cadeira-de-rodas-nova-pro-felipe",
+   "title": "Uma cadeira de rodas nova para o Fefo",
+   "organizer": "Sara",
+   "location": "",
+   "category": "inclusao",
+   "tags": [
+    "inclusao"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/cadeira-de-rodas-nova-pro-felipe",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6520403/1796649913.726.jpg",
+   "description": "O Fefo tem uma síndrome rara que afeta os músculos, além de autismo. Ele precisa de uma cadeira de rodas nova.",
+   "raised": 5289.0,
+   "goal": 10000,
+   "recurring": false,
+   "supporters": 73,
+   "featured": false,
+   "pix": "6520403@vakinha.com.br"
+  },
+  {
+   "id": "ajuda-para-comprar-uma-cama-hospitalar-eletrica-eliana-bardini-rodrigues-lima",
+   "title": "Cama hospitalar e cadeira para a Eliana",
+   "organizer": "Eliana Bardini Rodrigues Lima",
+   "location": "Ribeirão Preto/SP",
+   "category": "inclusao",
+   "tags": [
+    "inclusao"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajuda-para-comprar-uma-cama-hospitalar-eletrica-eliana-bardini-rodrigues-lima",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6499958/010784b1-8c32-41f6-9a98-2460f6b5bf81.jpeg",
+   "description": "Um AVC deixou a Eliana paralisada do lado esquerdo. Com a cama e a cadeira motorizada, ela ganha autonomia.",
+   "raised": 8872.94,
+   "goal": 15000,
+   "recurring": false,
+   "supporters": 133,
+   "featured": true,
+   "pix": "6499958@vakinha.com.br"
+  },
+  {
+   "id": "bateria-da-cadeira-de-rodas-da-vi",
+   "title": "Uma bateria nova para a cadeira da Vitória",
+   "organizer": "Vitória Aparecida",
+   "location": "Arujá/SP",
+   "category": "inclusao",
+   "tags": [
+    "inclusao"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/bateria-da-cadeira-de-rodas-da-vi",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6435885/1793840029.15.jpg",
+   "description": "A Vitória, de 20 anos, usa cadeira motorizada. A bateria nova devolve autonomia no dia a dia.",
+   "raised": 3340.0,
+   "goal": 4250,
+   "recurring": false,
+   "supporters": 61,
+   "featured": false,
+   "pix": "6435885@vakinha.com.br"
+  },
+  {
+   "id": "cadeira-de-rodas-motorizada-para-mirella-ter-mais-autonomia",
+   "title": "Cadeira motorizada para a Mirella",
+   "organizer": "Mirella Neves Garcia Esteves",
+   "location": "Mongaguá/SP",
+   "category": "inclusao",
+   "tags": [
+    "inclusao"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/cadeira-de-rodas-motorizada-para-mirella-ter-mais-autonomia",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6511308/1796253924.951.jpg",
+   "description": "Com paralisia cerebral, a Mirella depende de cadeira de rodas. A motorizada dá mais independência.",
+   "raised": 5260.0,
+   "goal": 11000,
+   "recurring": false,
+   "supporters": 38,
+   "featured": false,
+   "pix": "6511308@vakinha.com.br"
+  },
+  {
+   "id": "cadeira-de-rodas-para-o-joao-batista-urgente",
+   "title": "Cadeira de rodas especial para o João Batista",
+   "organizer": "Lúcia Catarina de Lima Vital",
+   "location": "Jacarezinho/PR",
+   "category": "inclusao",
+   "tags": [
+    "inclusao"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/cadeira-de-rodas-para-o-joao-batista-urgente",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6435776/1793839659.429.jpg",
+   "description": "A cadeira do João Batista está velha e não serve mais. A família já tem orçamento para a nova.",
+   "raised": 4906.07,
+   "goal": 7800,
+   "recurring": false,
+   "supporters": 55,
+   "featured": false,
+   "pix": "6435776@vakinha.com.br"
+  },
+  {
+   "id": "cadeira-de-rodas-postural-infantil-jucilaine-monteiro-da-silva-de-oliveira",
+   "title": "Cadeira postural para a pequena Alice",
+   "organizer": "Jucilaine Monteiro da Silva de Oliveira",
+   "location": "",
+   "category": "inclusao",
+   "tags": [
+    "inclusao"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/cadeira-de-rodas-postural-infantil-jucilaine-monteiro-da-silva-de-oliveira",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6448592/1794257900.506.jpg",
+   "description": "Aos 2 anos, a Alice teve sequelas de uma tuberculose no cérebro e precisa de uma cadeira adaptada.",
+   "raised": 8305.0,
+   "goal": 24000,
+   "recurring": false,
+   "supporters": 108,
+   "featured": false,
+   "pix": "6448592@vakinha.com.br"
+  },
+  {
+   "id": "natal-solidario-da-associacao-lua-esporte",
+   "title": "Natal Solidário da Lua Esporte",
+   "organizer": "Natal Solidário Associação Lua Esporte 2026",
+   "location": "Camanducaia/MG",
+   "category": "comunidades",
+   "tags": [
+    "comunidades"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/natal-solidario-da-associacao-lua-esporte",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6385698/1791910160.334.jpg",
+   "description": "Desde 2008 a associação oferece esporte e educação gratuitos. A campanha garante o Natal das crianças atendidas.",
+   "raised": 6690.0,
+   "goal": 12000,
+   "recurring": false,
+   "supporters": 39,
+   "featured": true,
+   "pix": "6385698@vakinha.com.br"
+  },
+  {
+   "id": "um-ar-de-solidariedade",
+   "title": "Ar-condicionado para a APAE de São Jerônimo",
+   "organizer": "APAE DE SÃO JERÔNIMO",
+   "location": "São Jerônimo/RS",
+   "category": "comunidades",
+   "tags": [
+    "comunidades"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/um-ar-de-solidariedade",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6504536/1796059881.28.jpg",
+   "description": "A APAE quer climatizar seus espaços para dar mais conforto aos alunos e às famílias.",
+   "raised": 1245.0,
+   "goal": 25000,
+   "recurring": false,
+   "supporters": 17,
+   "featured": false,
+   "pix": "6504536@vakinha.com.br"
+  },
+  {
+   "id": "a-nova-casa-do-projeto-behring",
+   "title": "Uma nova casa para o Projeto Behring",
+   "organizer": "Projeto Behringb Sports",
+   "location": "São Bento do Sapucaí/SP",
+   "category": "comunidades",
+   "tags": [
+    "comunidades"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/a-nova-casa-do-projeto-behring",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6276190/1787070787.73.jpg",
+   "description": "O projeto ensina jiu-jitsu de graça a cerca de 150 pessoas há 12 anos e precisa de um espaço maior.",
+   "raised": 4000.0,
+   "goal": 15000,
+   "recurring": false,
+   "supporters": 17,
+   "featured": false,
+   "pix": "6276190@vakinha.com.br"
+  },
+  {
+   "id": "ajude-a-desenvolver-a-continuar-construindo-caminhos",
+   "title": "Associação Desenvolver e a bocha paralímpica",
+   "organizer": "Associação Desenvolver",
+   "location": "Ilhabela/SP",
+   "category": "comunidades",
+   "tags": [
+    "comunidades"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajude-a-desenvolver-a-continuar-construindo-caminhos",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6439150/1793966108.648.jpg",
+   "description": "A associação promove inclusão de pessoas com deficiência por meio do esporte e da convivência.",
+   "raised": 700.0,
+   "goal": 1200,
+   "recurring": false,
+   "supporters": 8,
+   "featured": false,
+   "pix": "6439150@vakinha.com.br"
+  },
+  {
+   "id": "natal-solidario-rede-solidario-e-associacao-vila-nova-matinhos",
+   "title": "Natal Solidário em Matinhos",
+   "organizer": "Louis Trompczynski",
+   "location": "Matinhos/PR",
+   "category": "comunidades",
+   "tags": [
+    "comunidades"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/natal-solidario-rede-solidario-e-associacao-vila-nova-matinhos",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6446272/1794186909.702.jpg",
+   "description": "A Rede Solidária e a Associação Vila Nova arrecadam para dar presentes às crianças da comunidade.",
+   "raised": 2635.01,
+   "goal": 10000,
+   "recurring": false,
+   "supporters": 25,
+   "featured": false,
+   "pix": "6446272@vakinha.com.br"
+  },
+  {
+   "id": "ajude-a-cobrir-a-entrada-da-apae-chuva-ou-sol-nossas-criancas-nao-podem-esperar",
+   "title": "Uma cobertura na entrada da APAE",
+   "organizer": "APAE - Ponta Grossa",
+   "location": "Ponta Grossa/PR",
+   "category": "comunidades",
+   "tags": [
+    "comunidades"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajude-a-cobrir-a-entrada-da-apae-chuva-ou-sol-nossas-criancas-nao-podem-esperar",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6276819/1787168598.715.jpg",
+   "description": "Pais e alunos esperam sob sol e chuva na entrada da APAE. A vaquinha paga uma cobertura.",
+   "raised": 2820.0,
+   "goal": 20000,
+   "recurring": false,
+   "supporters": 16,
+   "featured": false,
+   "pix": "6276819@vakinha.com.br"
+  },
+  {
+   "id": "um-gesto-seu-pode-mudar-uma-vida",
+   "title": "Cestas do Bem contra a fome",
+   "organizer": "juciel Costta",
+   "location": "Senador Canedo/GO",
+   "category": "fome",
+   "tags": [
+    "fome"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/um-gesto-seu-pode-mudar-uma-vida",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6322395/1788818033.134.jpg",
+   "description": "A campanha compra cestas básicas para famílias que passam necessidade em Senador Canedo.",
+   "raised": 5789.03,
+   "goal": 20000,
+   "recurring": false,
+   "supporters": 131,
+   "featured": true,
+   "pix": "6322395@vakinha.com.br"
+  },
+  {
+   "id": "ajuda-projeto-fome-zero",
+   "title": "Projeto Fome Zero na Baixada Fluminense",
+   "organizer": "Projeto Fome Zero",
+   "location": "Nova Iguaçu/RJ",
+   "category": "fome",
+   "tags": [
+    "fome"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajuda-projeto-fome-zero",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6284265/1787533220.587.jpg",
+   "description": "Há mais de 6 anos a associação leva alimentos e roupas a famílias em extrema necessidade.",
+   "raised": 2165.0,
+   "goal": 100000,
+   "recurring": false,
+   "supporters": 34,
+   "featured": false,
+   "pix": "6284265@vakinha.com.br"
+  },
+  {
+   "id": "projeto-natal-sem-fome-amigos-do-papai-noel",
+   "title": "Natal Sem Fome na Zona Leste de SP",
+   "organizer": "Projeto por uma vida melhor",
+   "location": "São Paulo/SP",
+   "category": "fome",
+   "tags": [
+    "fome"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/projeto-natal-sem-fome-amigos-do-papai-noel",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6443251/1794091127.371.jpg",
+   "description": "Desde 2006 o projeto distribui cestas de Natal a famílias em vulnerabilidade na Zona Leste.",
+   "raised": 1890.0,
+   "goal": 10000,
+   "recurring": false,
+   "supporters": 21,
+   "featured": false,
+   "pix": "6443251@vakinha.com.br"
+  },
+  {
+   "id": "cestas-basicas-natal-morador-de-rua",
+   "title": "Cestas básicas para o Natal em Cabo Frio",
+   "organizer": "Valeria Coelho Sousa Muniz dos Santos",
+   "location": "Cabo Frio/RJ",
+   "category": "fome",
+   "tags": [
+    "fome"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/cestas-basicas-natal-morador-de-rua",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6506265/1796080345.577.jpg",
+   "description": "A Valéria monta cestas básicas para entregar a quem precisa no Natal.",
+   "raised": 505.01,
+   "goal": 3000,
+   "recurring": false,
+   "supporters": 7,
+   "featured": false,
+   "pix": "6506265@vakinha.com.br"
+  },
+  {
+   "id": "arrecadacao-em-prol-da-compra-de-cestas-basicas-para-doacao",
+   "title": "Alunos do Senai em Angra contra a fome",
+   "organizer": "Ana Vitória Maesse Freitas da Silva",
+   "location": "Angra dos Reis/RJ",
+   "category": "fome",
+   "tags": [
+    "fome"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/arrecadacao-em-prol-da-compra-de-cestas-basicas-para-doacao",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6497620/1795876228.319.jpg",
+   "description": "Uma turma do Senai junta dinheiro para comprar cestas básicas e doar a famílias da cidade.",
+   "raised": 260.0,
+   "goal": 1000,
+   "recurring": false,
+   "supporters": 7,
+   "featured": false,
+   "pix": "6497620@vakinha.com.br"
+  },
+  {
+   "id": "projeto-marmita-solidaria-marlon-mereu-cavalari",
+   "title": "Projeto Marmita Solidária",
+   "organizer": "MARLON MEREU CAVALARI",
+   "location": "",
+   "category": "fome",
+   "tags": [
+    "fome"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/projeto-marmita-solidaria-marlon-mereu-cavalari",
+   "image": "https://static.vakinha.com.br/static/v4/vaquinha_default.png",
+   "description": "Um grupo está começando a preparar e distribuir marmitas para pessoas em situação de vulnerabilidade.",
+   "raised": 200.0,
+   "goal": 1000,
+   "recurring": false,
+   "supporters": 5,
+   "featured": false,
+   "pix": "6514704@vakinha.com.br"
+  },
+  {
+   "id": "reativacao-do-viveiro-de-mudas-nativas-e-frutiferas-e-do-cemiterio-em-pedrinhas",
+   "title": "Reativar o viveiro de mudas nativas de Pedrinhas",
+   "organizer": "Felipe Rua",
+   "location": "Iguape/SP",
+   "category": "meioambiente",
+   "tags": [
+    "meioambiente"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/reativacao-do-viveiro-de-mudas-nativas-e-frutiferas-e-do-cemiterio-em-pedrinhas",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6162246/vaquinha_default.png",
+   "description": "O viveiro produz mudas nativas e frutíferas e faz educação ambiental na comunidade.",
+   "raised": 2805.91,
+   "goal": 10000,
+   "recurring": false,
+   "supporters": 12,
+   "featured": true,
+   "pix": "6162246@vakinha.com.br"
+  },
+  {
+   "id": "nos-ajude-a-melhorar-o-mundo-plantando-arvores",
+   "title": "Chácara Jasmine: mudas para quem não pode comprar",
+   "organizer": "Chácara Jasmine",
+   "location": "Cotegipe/BA",
+   "category": "meioambiente",
+   "tags": [
+    "meioambiente"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/nos-ajude-a-melhorar-o-mundo-plantando-arvores",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6285527/1787497158.695.jpg",
+   "description": "O viveiro doa mudas frutíferas. A vaquinha paga embalagens, sementes e substrato.",
+   "raised": 540.0,
+   "goal": 10000,
+   "recurring": false,
+   "supporters": 6,
+   "featured": false,
+   "pix": "6285527@vakinha.com.br"
+  },
+  {
+   "id": "ecopedal-inovacao-e-renda-na-reciclagem",
+   "title": "EcoPedal: catadores do Sertão de Alagoas",
+   "organizer": "Maria Gomes da Silva",
+   "location": "Piranhas/AL",
+   "category": "meioambiente",
+   "tags": [
+    "meioambiente"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ecopedal-inovacao-e-renda-na-reciclagem",
+   "image": "https://static.vakinha.com.br/static/v4/vaquinha_default.png",
+   "description": "Catadores da ASCARPI puxam centenas de quilos sob o sol. O projeto quer dar a eles veículos a pedal.",
+   "raised": 2014.0,
+   "goal": 8500,
+   "recurring": false,
+   "supporters": 20,
+   "featured": false,
+   "pix": "6202288@vakinha.com.br"
+  },
+  {
+   "id": "reforma-faixada-da-casa-uni-organicos",
+   "title": "UNI Orgânico Rio e a agricultura familiar",
+   "organizer": "Renato de Souza Martelleto",
+   "location": "Rio de Janeiro/RJ",
+   "category": "meioambiente",
+   "tags": [
+    "meioambiente"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/reforma-faixada-da-casa-uni-organicos",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6507850/1796483905.148.jpg",
+   "description": "A UNI aproxima produtores orgânicos de 15 estados e consumidores. A vaquinha paga a reforma da sede.",
+   "raised": 375.0,
+   "goal": 5000,
+   "recurring": false,
+   "supporters": 4,
+   "featured": false,
+   "pix": "6507850@vakinha.com.br"
+  },
+  {
+   "id": "ajude-a-preservar-o-coracao-verde-da-cavalhada-poa",
+   "title": "Preservar o Coração Verde da Cavalhada",
+   "organizer": "Humberto Duarte",
+   "location": "Porto Alegre/RS",
+   "category": "meioambiente",
+   "tags": [
+    "meioambiente"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajude-a-preservar-o-coracao-verde-da-cavalhada-poa",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6442878/1794079091.209.jpg",
+   "description": "Moradores defendem uma área de 23 mil m² de vegetação nativa na Av. Cavalhada.",
+   "raised": 1670.01,
+   "goal": 4000,
+   "recurring": false,
+   "supporters": 23,
+   "featured": false,
+   "pix": "6442878@vakinha.com.br"
+  },
+  {
+   "id": "fundo-para-manutencao-do-plantio-no-pao-de-acucar",
+   "title": "O reflorestamento do Pão de Açúcar",
+   "organizer": "Instituto Ecoflora",
+   "location": "Rio de Janeiro/RJ",
+   "category": "meioambiente",
+   "tags": [
+    "meioambiente"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/fundo-para-manutencao-do-plantio-no-pao-de-acucar",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6026334/1776286294.486.jpg",
+   "description": "O Instituto Ecoflora cuida há 23 anos de plantios de Mata Atlântica no entorno do Pão de Açúcar.",
+   "raised": 2160.0,
+   "goal": 30000,
+   "recurring": false,
+   "supporters": 24,
+   "featured": false,
+   "pix": "ecoflora@vakinha.com.br"
+  },
+  {
+   "id": "ajude-meu-pai-a-recuperar-a-visao-cirurgia-urgente-de-retina",
+   "title": "Valmor pode perder a visão",
+   "organizer": "VALMOR CLEBER DOS SANTOS",
+   "location": "Araçatuba/SP",
+   "category": "saude",
+   "tags": [
+    "saude"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajude-meu-pai-a-recuperar-a-visao-cirurgia-urgente-de-retina",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6510595/1796233717.322.jpg",
+   "description": "Com descolamento de retina, o Valmor precisa de uma cirurgia urgente. Sem ela, pode perder a visão.",
+   "raised": 12019.0,
+   "goal": 22000,
+   "recurring": false,
+   "supporters": 181,
+   "featured": true,
+   "pix": "6510595@vakinha.com.br"
+  },
+  {
+   "id": "ajuda-para-a-cirurgia-de-anderson-pereira",
+   "title": "Cirurgia para o instrutor de dança Anderson",
+   "organizer": "Elizandra De Oliveira",
+   "location": "Florianópolis/SC",
+   "category": "saude",
+   "tags": [
+    "saude"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajuda-para-a-cirurgia-de-anderson-pereira",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6510395/1796231030.652.jpg",
+   "description": "O Anderson rompeu o tendão do calcanhar e precisa de cirurgia urgente para voltar a dançar e trabalhar.",
+   "raised": 8905.0,
+   "goal": 15000,
+   "recurring": false,
+   "supporters": 99,
+   "featured": false,
+   "pix": "6510395@vakinha.com.br"
+  },
+  {
+   "id": "aelson-precisa-realizar-cirurgia-cardiaca",
+   "title": "Aelson e a cirurgia no coração",
+   "organizer": "Felipe Vieira",
+   "location": "",
+   "category": "saude",
+   "tags": [
+    "saude"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/aelson-precisa-realizar-cirurgia-cardiaca",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6477592/F0434020-946E-427C-891A-4C1259D91321.jpg",
+   "description": "O Aelson saiu da Bahia para trocar uma válvula do coração com urgência. A vaquinha cobre o tratamento.",
+   "raised": 4528.43,
+   "goal": 10000,
+   "recurring": false,
+   "supporters": 87,
+   "featured": false,
+   "pix": "6477592@vakinha.com.br"
+  },
+  {
+   "id": "cirurgia-da-kyara-carlos-cesar",
+   "title": "A cirurgia da Kyara, 5 anos",
+   "organizer": "Carlos César",
+   "location": "Vilhena/RO",
+   "category": "saude",
+   "tags": [
+    "saude"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/cirurgia-da-kyara-carlos-cesar",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6506918/1796143560.009.jpg",
+   "description": "Há 2 anos a Kyara sofre com problemas respiratórios e infecções. A cirurgia deve trazer alívio.",
+   "raised": 6029.74,
+   "goal": 15000,
+   "recurring": false,
+   "supporters": 94,
+   "featured": false,
+   "pix": "6506918@vakinha.com.br"
+  },
+  {
+   "id": "todos-pela-cirurgia-da-hellen",
+   "title": "Todos pela cirurgia da Hellen",
+   "organizer": "Thais da silva filgueiras",
+   "location": "",
+   "category": "saude",
+   "tags": [
+    "saude"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/todos-pela-cirurgia-da-hellen",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6514457/1796390899.257.jpg",
+   "description": "A Hellen precisa operar uma hérnia inguinal e a família não consegue pagar sozinha.",
+   "raised": 2925.3,
+   "goal": 5000,
+   "recurring": false,
+   "supporters": 44,
+   "featured": false,
+   "pix": "6514457@vakinha.com.br"
+  },
+  {
+   "id": "ajuda-para-custear-a-cirurgia-do-sulivan",
+   "title": "Juntos pela saúde do Sulivan",
+   "organizer": "Thamiris",
+   "location": "Campinas/SP",
+   "category": "saude",
+   "tags": [
+    "saude"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajuda-para-custear-a-cirurgia-do-sulivan",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6510108/1796237652.392.jpg",
+   "description": "O Sulivan recebeu um diagnóstico que exige cirurgia. A vaquinha ajuda a pagar o procedimento.",
+   "raised": 12151.0,
+   "goal": 40000,
+   "recurring": false,
+   "supporters": 72,
+   "featured": false,
+   "pix": "6510108@vakinha.com.br"
+  },
+  {
+   "id": "meu-ajude-a-ir-fazer-o-estagio-dos-meus-sonhos-na-prati-donaduzzi",
+   "title": "Charlotte e o estágio dos sonhos",
+   "organizer": "Charlotte",
+   "location": "",
+   "category": "sonhos",
+   "tags": [
+    "sonhos"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/meu-ajude-a-ir-fazer-o-estagio-dos-meus-sonhos-na-prati-donaduzzi",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6515768/1796431542.467.jpg",
+   "description": "Aluna de Farmácia da UFRJ, a Charlotte ganhou vaga de estágio na indústria e precisa se mudar.",
+   "raised": 1977.0,
+   "goal": 3000,
+   "recurring": false,
+   "supporters": 18,
+   "featured": true,
+   "pix": "6515768@vakinha.com.br"
+  },
+  {
+   "id": "meu-sonho-e-correr-a-maratona-de-buenos-aires-2027",
+   "title": "Correr a Maratona de Buenos Aires",
+   "organizer": "Thiago Penteado",
+   "location": "São Paulo/SP",
+   "category": "sonhos",
+   "tags": [
+    "sonhos"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/meu-sonho-e-correr-a-maratona-de-buenos-aires-2027",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6481351/1795295371.961.jpg",
+   "description": "Depois de 4 anos correndo, o Thiago quer completar sua primeira maratona internacional, em 2027.",
+   "raised": 649.99,
+   "goal": 1100,
+   "recurring": false,
+   "supporters": 7,
+   "featured": false,
+   "pix": "6481351@vakinha.com.br"
+  },
+  {
+   "id": "um-sonho-uma-oportunidade-uma-familia-apoiando",
+   "title": "Samuel, 8 anos, e o sonho do futebol",
+   "organizer": "Ana Santiago",
+   "location": "Cedral/SP",
+   "category": "sonhos",
+   "tags": [
+    "sonhos"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/um-sonho-uma-oportunidade-uma-familia-apoiando",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6512386/1796308439.386.jpg",
+   "description": "A família do Samuel busca apoio para ele ter oportunidades em peneiras e treinos.",
+   "raised": 1500.0,
+   "goal": 5000,
+   "recurring": false,
+   "supporters": 20,
+   "featured": false,
+   "pix": "6512386@vakinha.com.br"
+  },
+  {
+   "id": "meu-sonho-alana-vitoria-marreiros-moraes",
+   "title": "Alana não quer desistir do Direito",
+   "organizer": "Alana",
+   "location": "",
+   "category": "sonhos",
+   "tags": [
+    "sonhos"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/meu-sonho-alana-vitoria-marreiros-moraes",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6514649/1796408640.644.jpg",
+   "description": "No 6º período, a Alana precisa de ajuda para continuar pagando o curso de Direito.",
+   "raised": 465.01,
+   "goal": 1250,
+   "recurring": false,
+   "supporters": 8,
+   "featured": false,
+   "pix": "6514649@vakinha.com.br"
+  },
+  {
+   "id": "saymon-no-modelo-diplomatico-onu-new-york-city-2027",
+   "title": "Saymon num modelo da ONU em Nova York",
+   "organizer": "Saymon Daniel",
+   "location": "RJ",
+   "category": "sonhos",
+   "tags": [
+    "sonhos"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/saymon-no-modelo-diplomatico-onu-new-york-city-2027",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6460480/1794620030.623.jpg",
+   "description": "Estudante da UERJ, o Saymon foi selecionado para um modelo diplomático da ONU em 2027.",
+   "raised": 1130.0,
+   "goal": 16500,
+   "recurring": false,
+   "supporters": 13,
+   "featured": false,
+   "pix": "6460480@vakinha.com.br"
+  },
+  {
+   "id": "ajude-a-realizar-o-sonho-do-geraldo-e-familia",
+   "title": "Uma casa acessível para o Geraldo",
+   "organizer": "Maria de Lourdes dos Santos Rodrigues",
+   "location": "",
+   "category": "sonhos",
+   "tags": [
+    "sonhos"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajude-a-realizar-o-sonho-do-geraldo-e-familia",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6485136/CD7FAB01-B048-4F7E-B5A7-317F1A0041B7.jpg",
+   "description": "Com deficiência, o Geraldo sonha com uma casa adaptada para ele e a família.",
+   "raised": 2055.0,
+   "goal": 50000,
+   "recurring": false,
+   "supporters": 43,
+   "featured": false,
+   "pix": "6485136@vakinha.com.br"
+  },
+  {
+   "id": "ajuda-o-mario-luta-contra-um-cancer-no-estomago",
+   "title": "Mário contra um câncer no estômago",
+   "organizer": "Mario Silva",
+   "location": "Osasco/SP",
+   "category": "quasela",
+   "tags": [
+    "quasela"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajuda-o-mario-luta-contra-um-cancer-no-estomago",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6268140/1786656284.768.jpg",
+   "description": "O Mário precisa de apoio para iniciar o tratamento. Falta pouco para a meta.",
+   "raised": 9341.31,
+   "goal": 10000,
+   "recurring": false,
+   "supporters": 145,
+   "featured": false,
+   "pix": "6268140@vakinha.com.br"
+  },
+  {
+   "id": "a-enchente-afetou-a-trupe-circus-life",
+   "title": "A enchente atingiu a Trupe Circus Life",
+   "organizer": "NATALIA CRISTINA PEREIRA",
+   "location": "Poços de Caldas/MG",
+   "category": "quasela",
+   "tags": [
+    "quasela"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/a-enchente-afetou-a-trupe-circus-life",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6503271/1795994556.994.jpg",
+   "description": "A escola de circo foi alagada e perdeu materiais das aulas. Falta pouco para a meta.",
+   "raised": 7852.94,
+   "goal": 8000,
+   "recurring": false,
+   "supporters": 135,
+   "featured": false,
+   "pix": "6503271@vakinha.com.br"
+  },
+  {
+   "id": "ajude-meu-projeto-social-que-doa-marmitas-para-moradores-de-rua",
+   "title": "200 marmitas por semana para quem vive na rua",
+   "organizer": "Suely Garcia Correia",
+   "location": "",
+   "category": "quasela",
+   "tags": [
+    "quasela"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajude-meu-projeto-social-que-doa-marmitas-para-moradores-de-rua",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6462191/1794702285.052.jpg",
+   "description": "A Suely entrega cerca de 200 marmitas por semana a moradores de rua. Falta pouco para a meta.",
+   "raised": 4560.47,
+   "goal": 5000,
+   "recurring": false,
+   "supporters": 123,
+   "featured": false,
+   "pix": "6462191@vakinha.com.br"
+  },
+  {
+   "id": "ajuda-para-telar-ong",
+   "title": "Telas de proteção para os gatinhos da +7 Vidas",
+   "organizer": "DRIADA CANNES DO NASCIMENTO",
+   "location": "Porto Alegre/RS",
+   "category": "quasela",
+   "tags": [
+    "quasela"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajuda-para-telar-ong",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6275039/1787964047.133.jpg",
+   "description": "A ONG chegou a abrigar mais de 100 gatos nas enchentes. As telas deixam o espaço seguro.",
+   "raised": 7014.0,
+   "goal": 7560,
+   "recurring": false,
+   "supporters": 73,
+   "featured": false,
+   "pix": "6275039@vakinha.com.br"
+  },
+  {
+   "id": "me-ajude-a-estudar-na-faculdade-de-direito-da-usp",
+   "title": "João a caminho do Direito na USP",
+   "organizer": "Galvão",
+   "location": "Itapira/SP",
+   "category": "quasela",
+   "tags": [
+    "quasela"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/me-ajude-a-estudar-na-faculdade-de-direito-da-usp",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6509002/1796337102.663.jpg",
+   "description": "O João passou na Faculdade de Direito da USP e precisa de apoio para se manter em São Paulo.",
+   "raised": 11157.0,
+   "goal": 12000,
+   "recurring": false,
+   "supporters": 46,
+   "featured": false,
+   "pix": "6509002@vakinha.com.br"
+  },
+  {
+   "id": "ajude-na-festa-de-natal-de-criancas-em-tratamento-de-cancer",
+   "title": "Chapéus de Natal para crianças com câncer",
+   "organizer": "Aline Goncalves",
+   "location": "",
+   "category": "quasela",
+   "tags": [
+    "quasela"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/ajude-na-festa-de-natal-de-criancas-em-tratamento-de-cancer",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6478458/1795201786.336.jpg",
+   "description": "Uma oficina de chapéus personalizados vai alegrar a festa de fim de ano das crianças em tratamento.",
+   "raised": 1900.0,
+   "goal": 2000,
+   "recurring": false,
+   "supporters": 20,
+   "featured": false,
+   "pix": "6478458@vakinha.com.br"
+  },
+  {
+   "id": "associacao-maes-coragem-amigos-dos-autistas",
+   "title": "Mães Coragem, amigos dos autistas",
+   "organizer": "Jacqueline Oliveira Barros Cardoso",
+   "location": "Cabo Frio/RJ",
+   "category": "quasela",
+   "tags": [
+    "quasela"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/associacao-maes-coragem-amigos-dos-autistas",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6434924/1793813579.588.jpg",
+   "description": "Há 12 anos a associação acolhe crianças e adolescentes autistas e suas famílias. Falta pouco para a meta.",
+   "raised": 1575.86,
+   "goal": 1700,
+   "recurring": false,
+   "supporters": 16,
+   "featured": false,
+   "pix": "6434924@vakinha.com.br"
+  }
+ ]
 }
