@@ -1458,7 +1458,7 @@
    "goal": 10000,
    "recurring": false,
    "supporters": 12,
-   "featured": true,
+   "featured": false,
    "pix": "6162246@vakinha.com.br"
   },
   {
@@ -1538,7 +1538,7 @@
    "goal": 4000,
    "recurring": false,
    "supporters": 23,
-   "featured": false,
+   "featured": true,
    "pix": "6442878@vakinha.com.br"
   },
   {
