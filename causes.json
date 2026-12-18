@@ -1861,6 +1861,26 @@
    "supporters": 14,
    "featured": false,
    "pix": "6517941@vakinha.com.br"
+  },
+  {
+   "id": "me-ajude-a-recuperar-a-saude-do-meu-joelho",
+   "title": "Tratamento para o joelho da Dora",
+   "organizer": "Dora",
+   "location": "Campina Grande/PB",
+   "category": "saude",
+   "tags": [
+    "saude"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/me-ajude-a-recuperar-a-saude-do-meu-joelho",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6532321/f3a65ee3-7a8e-46b9-9ce6-2f09d76fab49.png",
+   "description": "Com lesões no joelho confirmadas em ressonância, Dora precisa de tratamento para aliviar as dores do dia a dia.",
+   "raised": 0,
+   "goal": 4000,
+   "recurring": false,
+   "supporters": 0,
+   "featured": false,
+   "pix": "6532321@vakinha.com.br"
   }
  ]
 }
