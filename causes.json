@@ -1881,6 +1881,26 @@
    "supporters": 0,
    "featured": false,
    "pix": "6532321@vakinha.com.br"
+  },
+  {
+   "id": "estou-ha-6-meses-desempregado-e-com-aluguel-atrasado",
+   "title": "César quer recomeçar vendendo pudins",
+   "organizer": "César",
+   "location": "Araçariguama/SP",
+   "category": "sonhos",
+   "tags": [
+    "sonhos"
+   ],
+   "platform": "Vakinha",
+   "url": "https://www.vakinha.com.br/vaquinha/estou-ha-6-meses-desempregado-e-com-aluguel-atrasado",
+   "image": "https://static.vakinha.com.br/uploads/vakinha/image/6551255/1797677145.034.jpg",
+   "description": "Desempregado, César quer fazer pudins de leite em casa e vender na rua. A vaquinha paga ingredientes, formas, utensílios e embalagens.",
+   "raised": 250,
+   "goal": 2200,
+   "recurring": false,
+   "supporters": 5,
+   "featured": false,
+   "pix": "6551255@vakinha.com.br"
   }
  ]
 }
