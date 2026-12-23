@@ -1901,6 +1901,26 @@
    "supporters": 5,
    "featured": false,
    "pix": "6551255@vakinha.com.br"
+  },
+  {
+   "id": "uma-corrente-de-solidariedade-para-o-pastor-marivaldo-s4cjb",
+   "title": "Pastor Marivaldo pede ajuda para despesas essenciais",
+   "organizer": "Marivaldo Santos Farias",
+   "location": "Santo Amaro/BA",
+   "category": "emergencias",
+   "tags": [
+    "emergencias"
+   ],
+   "platform": "Ajude Alguém Online",
+   "url": "https://ajudealguemonline.com.br/campanha/uma-corrente-de-solidariedade-para-o-pastor-marivaldo-s4cjb",
+   "image": "https://raw.githubusercontent.com/fabiopolato1/letshelp-dados/72f79e72ddf37cd2700095370200db67d4d107b2/fotos/2026-12-23-marivaldo.jpg",
+   "description": "Em dificuldade financeira pessoal, Marivaldo pede ajuda para pagar despesas essenciais. Ele diz que a campanha não é para as contas da igreja e que vai prestar contas do que receber.",
+   "raised": 0,
+   "goal": 3500,
+   "recurring": false,
+   "supporters": 0,
+   "featured": false,
+   "pix": ""
   }
  ]
 }
